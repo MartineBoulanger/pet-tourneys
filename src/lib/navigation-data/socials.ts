@@ -2,7 +2,7 @@ import {
   FaDiscord,
   FaYoutube,
   FaTwitch,
-  FaInstagram,
+  // FaInstagram,
   FaTiktok,
 } from 'react-icons/fa';
 import { FaBluesky } from 'react-icons/fa6';
@@ -27,20 +27,20 @@ export const socialsData: FooterData = [
     Icon: FaTwitch,
     name: 'Twitch',
   },
+  // {
+  //   id: 4,
+  //   url: 'https://www.instagram.com/petmastersleague/',
+  //   Icon: FaInstagram,
+  //   name: 'Instagram',
+  // },
   {
     id: 4,
-    url: 'https://www.instagram.com/petmastersleague/',
-    Icon: FaInstagram,
-    name: 'Instagram',
-  },
-  {
-    id: 5,
-    url: 'https://www.tiktok.com/@petmastersleague',
+    url: 'https://www.tiktok.com/@petmastersleaguepml',
     Icon: FaTiktok,
     name: 'TikTok',
   },
   {
-    id: 6,
+    id: 5,
     url: 'https://bsky.app/profile/petmastersleague.bsky.social',
     Icon: FaBluesky,
     name: 'Bluesky',
