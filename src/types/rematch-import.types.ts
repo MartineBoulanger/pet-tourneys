@@ -23,6 +23,7 @@ export type RematchTeam = {
   groupId: string;
   hasScript: boolean;
   script: string;
+  notes: string;
   importString: string;
 };
 
@@ -247,7 +248,14 @@ export type PetMatchSettings = {
     theme: 'dark';
     petCardBackground: 'marble';
     compactPetListRows: boolean;
+    showFolderTabs: boolean;
+    hiddenFolderTabs: null;
     teamCardHeightMode: 'normal';
+    showMenuIcon: boolean;
+    showFavoriteIcon: boolean;
+    showNotesIcon: boolean;
+    showScriptIcon: boolean;
+    showStatisticsIcon: boolean;
     petTypeFilterDisplayMode: 'both';
     petListBreedPosition: 'right';
   };
@@ -258,7 +266,9 @@ export type PetMatchSettings = {
   petCardTeamsEnabled: boolean;
   petCardLevellingQueueEnabled: boolean;
   petCardTargetEnabled: boolean;
+  petCardBattleSlotsEnabled: boolean;
   levellingQueueAutoAddMode: 'disabled';
+  levellingQueueAutoLoadNext: boolean;
   summonedPetMode: 'keep';
   restorePreviousSummonedPet: boolean;
   autoOpenNotesOnPvEBattle: boolean;

@@ -42,3 +42,8 @@ next-env.d.ts
 
 # VSC
 .vscode
+
+# pet sync system
+.pet-sync-build/
+pet-comparison.json
+pet-comparison.md
