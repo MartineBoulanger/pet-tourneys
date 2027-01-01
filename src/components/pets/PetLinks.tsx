@@ -5,6 +5,7 @@ import type { PetJournalFields } from '@/types/supabase.types';
 export function PetLinks({ pet }: { pet: PetJournalFields }) {
   const npc = pet.npc_id;
   const url = pet.warcraftpets_url;
+
   const links = [
     {
       label: 'Wowhead',
@@ -25,7 +26,9 @@ export function PetLinks({ pet }: { pet: PetJournalFields }) {
       href: npc && 'https://www.wow-petguide.com/Pet/' + npc,
     },
   ];
+
   if (!links.some((link) => link.href)) return null;
+
   return (
     <nav aria-label='External pet resources' className='relative z-10'>
       <div className='rounded-full w-full max-w-[600px] h-[2px] my-5 bg-medium-grey' />

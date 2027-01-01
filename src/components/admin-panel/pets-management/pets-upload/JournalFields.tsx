@@ -22,7 +22,7 @@ export function JournalFields({ value, onChange }: Props) {
           onChange({ npc_id: e.target.value ? e.target.valueAsNumber : null })
         }
       />
-      
+
       <Input
         label='Collection limit'
         id='max-owned'
@@ -38,6 +38,7 @@ export function JournalFields({ value, onChange }: Props) {
           })
         }
       />
+
       <Select
         label='Obtainable'
         id='obtainable'
@@ -72,6 +73,7 @@ export function IconField({ value, onChange }: Props) {
         value={value.icon_url ?? ''}
         onChange={(e) => onChange({ icon_url: e.target.value.trim() || null })}
       />
+
       <Paragraph className='mt-1 text-sm text-foreground/70'>
         Leave blank to use the Cloudinary icon.
       </Paragraph>
@@ -85,10 +87,13 @@ export function SourceFields({ value, onChange }: Props) {
       <Heading as='h3' className='text-lg font-semibold text-humanoid'>
         External links
       </Heading>
-      <PetLinks pet={value} divider={false} />
+
+      <PetLinks pet={value} />
+
       <Paragraph className='text-sm text-foreground/70'>
         The NPC ID provides the Wowhead and Xu-Fu’s links.
       </Paragraph>
+
       <Input
         label='WarcraftPets URL'
         type='url'
@@ -102,7 +107,8 @@ export function SourceFields({ value, onChange }: Props) {
           onChange({ warcraftpets_url: e.target.value.trim() || null })
         }
       />
-      <hr className='my-5 border-blue-grey' />
+
+      <div className='rounded-full w-full h-[1px] my-5 mx-auto bg-blue-grey' />
     </div>
   );
 }
