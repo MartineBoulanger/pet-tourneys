@@ -6,9 +6,9 @@ import { Pet, PET_TYPE_IMAGES } from '@/types/supabase.types';
 export function PetIcon({ pet }: { pet: Pet }) {
   return (
     <div className='flex items-center h-[40px] w-[40px]'>
-      {pet.icon ? (
+      {pet.icon_url || pet.icon ? (
         <Image
-          src={pet.icon?.secure_url || ''}
+          src={pet.icon_url || pet.icon?.secure_url || ''}
           alt={pet.name}
           className='w-full h-full object-contain'
           width={40}

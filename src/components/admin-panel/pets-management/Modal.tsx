@@ -1,5 +1,6 @@
 'use client';
 
+import { PetLinks } from '@/components/pets/PetLinks';
 import Image from 'next/image';
 import { FaEdit, FaTrash } from 'react-icons/fa';
 import { MdOutlineImageNotSupported } from 'react-icons/md';
@@ -22,9 +23,9 @@ export function PetModal({ pet, onClose, onEdit, onDelete }: PetModalProps) {
       className='lg:max-w-4xl w-full max-h-[90vh]'
     >
       <Heading as='h2' className='mb-2.5 lg:mb-5'>
-        {pet.icon ? (
+        {pet.icon_url || pet.icon ? (
           <Image
-            src={pet.icon?.secure_url}
+            src={pet.icon_url || pet.icon?.secure_url || ''}
             alt={pet.name}
             className='w-10 h-10 mr-2.5 lg:mr-5 inline-block'
             width={24}
@@ -53,6 +54,15 @@ export function PetModal({ pet, onClose, onEdit, onDelete }: PetModalProps) {
           )}
 
           <div className='space-y-2.5 lg:space-y-5'>
+            <Paragraph>
+              NPC ID: {pet.npc_id ?? 'Unknown'} · Collection limit:{' '}
+              {pet.max_owned ?? 'Unknown'} · Obtainable:{' '}
+              {pet.is_obtainable == null
+                ? 'Unknown'
+                : pet.is_obtainable
+                  ? 'Yes'
+                  : 'No'}
+            </Paragraph>
             <div>
               <Paragraph className='text-sm text-humanoid uppercase'>
                 {'Type'}
@@ -86,7 +96,7 @@ export function PetModal({ pet, onClose, onEdit, onDelete }: PetModalProps) {
                   {'Health'}
                 </Paragraph>
                 <Paragraph className='text-lg font-semibold'>
-                  {pet.base_health || 'N/A'}
+                  {pet.base_health ?? 'N/A'}
                 </Paragraph>
               </div>
               <div>
@@ -94,7 +104,7 @@ export function PetModal({ pet, onClose, onEdit, onDelete }: PetModalProps) {
                   {'Power'}
                 </Paragraph>
                 <Paragraph className='text-lg font-semibold'>
-                  {pet.base_power || 'N/A'}
+                  {pet.base_power ?? 'N/A'}
                 </Paragraph>
               </div>
               <div>
@@ -102,7 +112,7 @@ export function PetModal({ pet, onClose, onEdit, onDelete }: PetModalProps) {
                   {'Speed'}
                 </Paragraph>
                 <Paragraph className='text-lg font-semibold'>
-                  {pet.base_speed || 'N/A'}
+                  {pet.base_speed ?? 'N/A'}
                 </Paragraph>
               </div>
             </div>
@@ -225,6 +235,7 @@ export function PetModal({ pet, onClose, onEdit, onDelete }: PetModalProps) {
             </div>
           </div>
         )}
+        <PetLinks pet={pet} />
       </div>
 
       <div className='flex items-center justify-center lg:justify-end gap-2.5 pt-2.5 lg:pt-5'>

@@ -41,7 +41,7 @@ export function DownloadAllPetsButton({ className }: { className?: string }) {
         Breeds: pet.breeds?.join(', '),
         Source: pet.source,
         Description: pet.description,
-        Icon_Url: pet.icon?.secure_url,
+        Icon_Url: pet.icon_url || pet.icon?.secure_url,
         Image_Url: pet.image?.secure_url,
       }));
 

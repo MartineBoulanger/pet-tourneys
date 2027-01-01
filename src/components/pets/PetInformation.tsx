@@ -12,7 +12,7 @@ export function PetInformation({
       <Heading as='h2' className='mb-2.5' style={{ color: petTypeColor }}>
         {'Information'}
       </Heading>
-      <div className='grid grid-cols-3 gap-5'>
+      <div className='grid grid-cols-2 gap-5 sm:grid-cols-3'>
         <div>
           <Paragraph className='text-sm text-foreground/60'>{'Type'}</Paragraph>
           <PetType type={pet.type} family={family} className='font-semibold' />
@@ -60,6 +60,36 @@ export function PetInformation({
           </Paragraph>
           <Paragraph className='text-md font-semibold'>
             {!pet.is_vanity ? 'Yes' : 'No'}
+          </Paragraph>
+        </div>
+
+        <div>
+          <Paragraph className='text-sm text-foreground/60'>
+            {'Collection limit'}
+          </Paragraph>
+          <Paragraph className='text-md font-semibold'>
+            {pet.max_owned ?? 'Unknown'}
+          </Paragraph>
+        </div>
+
+        <div>
+          <Paragraph className='text-sm text-foreground/60'>
+            {'Obtainable'}
+          </Paragraph>
+          <Paragraph className='text-md font-semibold'>
+            {pet.is_obtainable == null ? 'Unknown' : pet.is_obtainable ? 'Yes' : 'No'}
+          </Paragraph>
+        </div>
+      </div>
+      <div className='mt-5 grid grid-cols-2 gap-5 border-t-2 border-medium-grey pt-5 sm:grid-cols-3'>
+        <div>
+          <Paragraph className='text-sm text-foreground/60'>Species ID</Paragraph>
+          <Paragraph className='text-md font-semibold'>{pet.id}</Paragraph>
+        </div>
+        <div>
+          <Paragraph className='text-sm text-foreground/60'>NPC ID</Paragraph>
+          <Paragraph className='text-md font-semibold'>
+            {pet.npc_id ?? 'Unknown'}
           </Paragraph>
         </div>
       </div>

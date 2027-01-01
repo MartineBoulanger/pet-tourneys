@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "pets:compare": "tsc -p tsconfig.pet-sync.json && node --env-file=.env .pet-sync-build/lib/pet-sync/compare-cli.js",
+    "pets:export": "tsc -p tsconfig.pet-sync.json && node .pet-sync-build/lib/pet-sync/export-cli.js",
+    "pets:preview": "tsc -p tsconfig.pet-sync.json && node --env-file=.env .pet-sync-build/lib/pet-sync/preview.js",
+    "pets:test": "tsc -p tsconfig.pet-sync.json && node --test .pet-sync-build/lib/pet-sync/index.test.js",
     "dev": "next dev --turbopack",
     "build": "next build",
     "build:memory": "next build --experimental-debug-memory-usage",

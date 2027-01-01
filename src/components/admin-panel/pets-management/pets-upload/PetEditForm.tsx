@@ -1,5 +1,7 @@
 'use client';
 
+import { JournalFields, SourceFields, IconField } from './JournalFields';
+import { battleLogName } from '@/lib/pet-sync/names';
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { updatePet } from '@/actions/supabase/pets-schema/pets/updatePets';
@@ -61,6 +63,11 @@ export function PetEditForm({ pet, onSuccess, onCancel }: PetEditFormProps) {
 
   const [formData, setFormData] = useState<Omit<PetData, 'icon' | 'image'>>({
     id: pet.id,
+    npc_id: pet.npc_id ?? null,
+    is_obtainable: pet.is_obtainable ?? null,
+    max_owned: pet.max_owned ?? null,
+    icon_url: pet.icon_url ?? null,
+    warcraftpets_url: pet.warcraftpets_url ?? null,
     name: pet.name || '',
     type: pet.type || 'Beast',
     expansion: pet.expansion || 'Classic',
@@ -75,9 +82,9 @@ export function PetEditForm({ pet, onSuccess, onCancel }: PetEditFormProps) {
     ability_4: pet.ability_4 || null,
     ability_5: pet.ability_5 || null,
     ability_6: pet.ability_6 || null,
-    base_health: pet.base_health || null,
-    base_power: pet.base_power || null,
-    base_speed: pet.base_speed || null,
+    base_health: pet.base_health ?? null,
+    base_power: pet.base_power ?? null,
+    base_speed: pet.base_speed ?? null,
     breeds: pet.breeds || null,
     source: pet.source || null,
     description: pet.description || null,
@@ -89,6 +96,7 @@ export function PetEditForm({ pet, onSuccess, onCancel }: PetEditFormProps) {
 
     const dataToSubmit: PetData = {
       ...formData,
+      name: battleLogName(formData.name.trim()),
       icon: selectedIcon,
       image: selectedImage,
       breeds: selectedBreeds.length > 0 ? selectedBreeds : null,
@@ -158,7 +166,7 @@ export function PetEditForm({ pet, onSuccess, onCancel }: PetEditFormProps) {
 
           <div className='grid md:grid-cols-2 gap-4'>
             <Input
-              label='Pet ID (Blizzard ID)'
+              label='Species ID (Blizzard)'
               id='pet-id'
               name='pet-id'
               type='number'
@@ -221,7 +229,7 @@ export function PetEditForm({ pet, onSuccess, onCancel }: PetEditFormProps) {
               onChange={(e) =>
                 setFormData({
                   ...formData,
-                  source: e.target.value as PetSource,
+                  source: (e.target.value as PetSource) || null,
                 })
               }
             >
@@ -231,6 +239,13 @@ export function PetEditForm({ pet, onSuccess, onCancel }: PetEditFormProps) {
               ))}
             </Select>
           </div>
+        </div>
+
+        <div className='mt-4'>
+          <JournalFields
+            value={formData}
+            onChange={(patch) => setFormData((prev) => ({ ...prev, ...patch }))}
+          />
         </div>
 
         <div className='rounded-full w-full h-[1px] my-5 mx-auto bg-blue-grey' />
@@ -252,12 +267,19 @@ export function PetEditForm({ pet, onSuccess, onCancel }: PetEditFormProps) {
 
             <Selector
               folder='pml-pet-icons'
-              label='Pet Icon'
+              label='Cloudinary icon (fallback)'
               selectedImage={selectedIcon}
               onImageSelect={setSelectedIcon}
               showPreview={true}
             />
           </div>
+        </div>
+
+        <div className='mt-4'>
+          <IconField
+            value={formData}
+            onChange={(patch) => setFormData((prev) => ({ ...prev, ...patch }))}
+          />
         </div>
 
         <div className='rounded-full w-full h-[1px] my-5 mx-auto bg-blue-grey' />
@@ -274,12 +296,12 @@ export function PetEditForm({ pet, onSuccess, onCancel }: PetEditFormProps) {
               id='pet-base-health'
               name='pet-base-health'
               type='number'
-              step='0.1'
-              value={formData.base_health || ''}
+              step='any'
+              value={formData.base_health ?? ''}
               onChange={(e) =>
                 setFormData({
                   ...formData,
-                  base_health: parseFloat(e.target.value) || null,
+                  base_health: e.target.value ? e.target.valueAsNumber : null,
                 })
               }
             />
@@ -289,12 +311,12 @@ export function PetEditForm({ pet, onSuccess, onCancel }: PetEditFormProps) {
               id='pet-base-power'
               name='pet-base-power'
               type='number'
-              step='0.1'
-              value={formData.base_power || ''}
+              step='any'
+              value={formData.base_power ?? ''}
               onChange={(e) =>
                 setFormData({
                   ...formData,
-                  base_power: parseFloat(e.target.value) || null,
+                  base_power: e.target.value ? e.target.valueAsNumber : null,
                 })
               }
             />
@@ -304,12 +326,12 @@ export function PetEditForm({ pet, onSuccess, onCancel }: PetEditFormProps) {
               id='pet-base-speed'
               name='pet-base-speed'
               type='number'
-              step='0.1'
-              value={formData.base_speed || ''}
+              step='any'
+              value={formData.base_speed ?? ''}
               onChange={(e) =>
                 setFormData({
                   ...formData,
-                  base_speed: parseFloat(e.target.value) || null,
+                  base_speed: e.target.value ? e.target.valueAsNumber : null,
                 })
               }
             />
@@ -437,6 +459,11 @@ export function PetEditForm({ pet, onSuccess, onCancel }: PetEditFormProps) {
         </div>
 
         <div className='rounded-full w-full h-[1px] my-5 mx-auto bg-blue-grey' />
+
+        <SourceFields
+          value={formData}
+          onChange={(patch) => setFormData((prev) => ({ ...prev, ...patch }))}
+        />
 
         {/* Flags */}
         <div className='space-y-4'>

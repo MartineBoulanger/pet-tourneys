@@ -1,3 +1,4 @@
+import { PetLinks } from '@/components/pets/PetLinks';
 import { Alliance } from '@/assets/Alliance';
 import { Horde } from '@/assets/Horde';
 import { Pet, PET_TYPE_COLORS, Family } from '@/types/supabase.types';
@@ -78,6 +79,7 @@ export async function PetDetails({ pet }: { pet: Pet }) {
           abilities={abilities}
           showHeading
         />
+        <PetLinks pet={pet} />
         {/* Pet Type Image on background */}
         <PetTypeImage pet={pet} />
       </div>

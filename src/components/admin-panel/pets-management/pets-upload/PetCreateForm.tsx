@@ -1,5 +1,7 @@
 'use client';
 
+import { JournalFields, SourceFields, IconField } from './JournalFields';
+import { battleLogName } from '@/lib/pet-sync/names';
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { createPet } from '@/actions/supabase/pets-schema/pets/createPet';
@@ -58,12 +60,10 @@ export function PetCreateForm() {
 
     const dataToSubmit = {
       ...formData,
+      name: battleLogName(formData.name.trim()),
       icon: selectedIcon || null,
       image: selectedImage || null,
       breeds: selectedBreeds.length > 0 ? selectedBreeds : null,
-      base_health: formData.base_health || 0,
-      base_power: formData.base_power || 0,
-      base_speed: formData.base_speed || 0,
     };
 
     const result = await createPet(dataToSubmit, '/admin-panel/pets');
@@ -104,12 +104,14 @@ export function PetCreateForm() {
 
         <div className='grid md:grid-cols-2 gap-4'>
           <Input
-            label='Pet ID (Blizzard ID)'
+            label='Species ID (Blizzard)'
             id='pet-id'
             name='pet-id'
             type='number'
             required
-            value={formData.id || 0}
+            min={1}
+            max={2147483647}
+            value={formData.id || ''}
             onChange={(e) =>
               setFormData({
                 ...formData,
@@ -169,7 +171,7 @@ export function PetCreateForm() {
             onChange={(e) =>
               setFormData({
                 ...formData,
-                source: e.target.value as PetSource,
+                source: (e.target.value as PetSource) || null,
               })
             }
           >
@@ -179,6 +181,13 @@ export function PetCreateForm() {
             ))}
           </Select>
         </div>
+      </div>
+
+      <div className='mt-4'>
+        <JournalFields
+          value={formData}
+          onChange={(patch) => setFormData((prev) => ({ ...prev, ...patch }))}
+        />
       </div>
 
       <div className='rounded-full w-full h-[1px] my-5 mx-auto bg-blue-grey' />
@@ -200,12 +209,19 @@ export function PetCreateForm() {
 
           <Selector
             folder='pml-pet-icons'
-            label='Pet Icon'
+            label='Cloudinary icon (fallback)'
             selectedImage={selectedIcon}
             onImageSelect={setSelectedIcon}
             showPreview={true}
           />
         </div>
+      </div>
+
+      <div className='mt-4'>
+        <IconField
+          value={formData}
+          onChange={(patch) => setFormData((prev) => ({ ...prev, ...patch }))}
+        />
       </div>
 
       <div className='rounded-full w-full h-[1px] my-5 mx-auto bg-blue-grey' />
@@ -222,12 +238,12 @@ export function PetCreateForm() {
             id='pet-base-health'
             name='pet-base-health'
             type='number'
-            step='0.1'
-            value={formData.base_health || ''}
+            step='any'
+            value={formData.base_health ?? ''}
             onChange={(e) =>
               setFormData({
                 ...formData,
-                base_health: parseFloat(e.target.value) || null,
+                base_health: e.target.value ? e.target.valueAsNumber : null,
               })
             }
           />
@@ -237,12 +253,12 @@ export function PetCreateForm() {
             id='pet-base-power'
             name='pet-base-power'
             type='number'
-            step='0.1'
-            value={formData.base_power || ''}
+            step='any'
+            value={formData.base_power ?? ''}
             onChange={(e) =>
               setFormData({
                 ...formData,
-                base_power: parseFloat(e.target.value) || null,
+                base_power: e.target.value ? e.target.valueAsNumber : null,
               })
             }
           />
@@ -252,12 +268,12 @@ export function PetCreateForm() {
             id='pet-base-speed'
             name='pet-base-speed'
             type='number'
-            step='0.1'
-            value={formData.base_speed || ''}
+            step='any'
+            value={formData.base_speed ?? ''}
             onChange={(e) =>
               setFormData({
                 ...formData,
-                base_speed: parseFloat(e.target.value) || null,
+                base_speed: e.target.value ? e.target.valueAsNumber : null,
               })
             }
           />
@@ -385,6 +401,11 @@ export function PetCreateForm() {
       </div>
 
       <div className='rounded-full w-full h-[1px] my-5 mx-auto bg-blue-grey' />
+
+      <SourceFields
+        value={formData}
+        onChange={(patch) => setFormData((prev) => ({ ...prev, ...patch }))}
+      />
 
       {/* Flags */}
       <div className='space-y-4'>

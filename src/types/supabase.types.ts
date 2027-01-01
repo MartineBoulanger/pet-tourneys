@@ -489,7 +489,15 @@ export type ExportPet = {
 // =================================================
 // Local types for the pets schema
 // =================================================
-export type Pet = Omit<
+export type PetJournalFields = {
+  npc_id?: number | null;
+  max_owned?: number | null;
+  is_obtainable?: boolean | null;
+  icon_url?: string | null;
+  warcraftpets_url?: string | null;
+};
+
+export type Pet = PetJournalFields & Omit<
   PetsDB['pets']['Tables']['pets']['Row'],
   'image' | 'icon'
 > & {
@@ -509,7 +517,12 @@ export type PetsManagerProps = {
 
 export type PetsToolbarProps = {
   pets: Pet[];
-  setPets: (pets: Pet[]) => void;
+  search: string;
+  filter: import('@/lib/pet-filters').PetFilter;
+  onSearch: (term: string) => void;
+  onFilter: (filter: import('@/lib/pet-filters').PetFilter) => void;
+  total: number;
+  loading: boolean;
   selected: number[];
   setSelected: (selected: number[]) => void;
   viewMode: 'grid' | 'list';
@@ -544,7 +557,7 @@ export type PetCardProps = {
   onDelete: (id: number) => void;
 };
 
-export type PetData = {
+export type PetData = PetJournalFields & {
   id: number;
   name: string;
   type: PetType;

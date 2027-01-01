@@ -32,6 +32,7 @@ async function fetchNewToken(): Promise<TokenCache> {
       'Content-Type': 'application/x-www-form-urlencoded',
     },
     body: 'grant_type=client_credentials',
+    signal: AbortSignal.timeout(20000),
     cache: 'no-store',
   });
 

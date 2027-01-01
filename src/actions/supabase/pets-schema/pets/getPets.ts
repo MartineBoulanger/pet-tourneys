@@ -1,6 +1,6 @@
 'use server';
 
-import { revalidatePath } from 'next/cache';
+import { petConditions, type PetFilter } from '@/lib/pet-filters';
 import { petsTable } from '@/actions/supabase/actions';
 import { Pet } from '@/types/supabase.types';
 import { fetchAllTableRows } from '@/utils/supabase/fetchAllTableRows';
@@ -12,27 +12,35 @@ import { parseCloudinaryImage } from '@/utils/supabase/parseCloudinaryImage';
 export const getPets = async (
   page: number = 1,
   pageSize: number = 20,
-  path: string = '',
+  search = '',
+  filter: PetFilter = 'all',
 ) => {
   try {
     const pets = await petsTable();
 
-    // Calculate range for pagination
     const from = (page - 1) * pageSize;
-    const to = from + pageSize - 1;
-
-    // Get paginated data and total count
-    const { data, error, count } = await pets
-      .select('*', { count: 'exact' })
-      .range(from, to)
-      .order('id', { ascending: false });
+    const query = pets.select('*', { count: 'exact' });
+    const term = search.trim();
+    if (/^\d+$/.test(term) && Number(term) <= 2147483647) {
+      query.or('id.eq.' + Number(term) + ',npc_id.eq.' + Number(term));
+    } else if (term) {
+      query.ilike('name', '%' + term.replace(/[\\%_]/g, '\\$&') + '%');
+    }
+    if (filter !== 'all' && Object.hasOwn(petConditions, filter)) {
+      query.or(petConditions[filter]);
+    }
+    const { data, error, count } = await query
+      .order('id', { ascending: false })
+      .range(from, from + pageSize - 1);
 
     if (error) {
       console.error('Supabase error:', error);
-      return { success: false, error: error.message };
+      return {
+        success: false,
+        error: error.message,
+        outOfRange: error.code === 'PGRST103',
+      };
     }
-
-    revalidatePath(path);
 
     return {
       success: true,

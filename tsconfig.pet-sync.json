@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {},
+    "module": "commonjs", "moduleResolution": "node", "types": ["node", "next"],
+    "noEmit": false, "incremental": false, "rootDir": "src",
+    "outDir": ".pet-sync-build", "noEmitOnError": true
+  },
+  "include": ["src/lib/pet-sync/**/*.ts"]
+}

@@ -1,0 +1,2585 @@
+[
+  {
+    "npc": 223446,
+    "map": 2248,
+    "quest": null,
+    "name": "Collector Dyna",
+    "ids": [4551, 4550, 4549]
+  },
+  {
+    "npc": 223407,
+    "map": 2248,
+    "quest": null,
+    "name": "Awakened Custodian",
+    "ids": [4561, null, null]
+  },
+  {
+    "npc": 223444,
+    "map": 2214,
+    "quest": null,
+    "name": "Friendhaver Grem",
+    "ids": [4564, 4553, 4554]
+  },
+  {
+    "npc": 222535,
+    "map": 2214,
+    "quest": null,
+    "name": "Haywire Servobot",
+    "ids": [4488, null, null]
+  },
+  {
+    "npc": 223442,
+    "map": 2215,
+    "quest": null,
+    "name": "Kyrie",
+    "ids": [4559, 4555, 4552]
+  },
+  {
+    "npc": 223409,
+    "map": 2215,
+    "quest": null,
+    "name": "Guttergunk",
+    "ids": [4562, null, null]
+  },
+  {
+    "npc": 223406,
+    "map": 2255,
+    "quest": null,
+    "name": "Zaedu",
+    "ids": [4560, null, null]
+  },
+  {
+    "npc": 196264,
+    "map": 2022,
+    "quest": 66551,
+    "name": "Haniko",
+    "ids": [3387, 3386, 3388]
+  },
+  {
+    "npc": 189376,
+    "map": 2022,
+    "quest": 66588,
+    "name": "Swog",
+    "ids": [3268, null, null]
+  },
+  {
+    "npc": 201802,
+    "map": 2022,
+    "quest": 74840,
+    "name": "Excavator Morgrum Emberflint",
+    "ids": [3452, 3451, 3450]
+  },
+  {
+    "npc": 201849,
+    "map": 2022,
+    "quest": 74841,
+    "name": "Adinakon",
+    "ids": [3453, null, null]
+  },
+  {
+    "npc": 197102,
+    "map": 2023,
+    "quest": 71140,
+    "name": "Bakhushek",
+    "ids": [3392, 3391, null]
+  },
+  {
+    "npc": 197447,
+    "map": 2023,
+    "quest": 71206,
+    "name": "Stormamu",
+    "ids": [3402, null, null]
+  },
+  {
+    "npc": 201878,
+    "map": 2023,
+    "quest": 74837,
+    "name": "Vikshi Thunderpaw",
+    "ids": [3457, 3456, 3455]
+  },
+  {
+    "npc": 201858,
+    "map": 2023,
+    "quest": 74838,
+    "name": "Lyver",
+    "ids": [3454, null, null]
+  },
+  {
+    "npc": 197417,
+    "map": 2024,
+    "quest": 71202,
+    "name": "Arcantus",
+    "ids": [3401, null, null]
+  },
+  {
+    "npc": 196069,
+    "map": 2024,
+    "quest": 71145,
+    "name": "Patchu",
+    "ids": [3393, 3394, 3395]
+  },
+  {
+    "npc": 196206,
+    "map": 2024,
+    "quest": 70732,
+    "name": "Gwosh",
+    "ids": [3377, null, null]
+  },
+  {
+    "npc": 201899,
+    "map": 2024,
+    "quest": 74836,
+    "name": "Izal Whitemoon",
+    "ids": [3460, 3459, 3458]
+  },
+  {
+    "npc": 202440,
+    "map": 2024,
+    "quest": 74835,
+    "name": "Enok the Stinky",
+    "ids": [3465, null, null]
+  },
+  {
+    "npc": 197336,
+    "map": 2025,
+    "quest": 71166,
+    "name": "Enyobon",
+    "ids": [3396, null, null]
+  },
+  {
+    "npc": 197350,
+    "map": 2025,
+    "quest": 71180,
+    "name": "Setimothes",
+    "ids": [3397, 3398, 3400]
+  },
+  {
+    "npc": 202458,
+    "map": 2025,
+    "quest": 74792,
+    "name": "Stargazer Zenoth",
+    "ids": [3474, 3473, 3472]
+  },
+  {
+    "npc": 202452,
+    "map": 2025,
+    "quest": 74794,
+    "name": "Malfunctioning Matrix",
+    "ids": [3466, null, null]
+  },
+  {
+    "npc": 200677,
+    "map": 2151,
+    "quest": 73146,
+    "name": "Storm-Touched Swoglet",
+    "ids": [3444, null, null]
+  },
+  {
+    "npc": 200684,
+    "map": 2151,
+    "quest": 73146,
+    "name": "Vortex (Legendary)",
+    "ids": [3429, null, null]
+  },
+  {
+    "npc": 200682,
+    "map": 2151,
+    "quest": 73146,
+    "name": "Vortex (Epic)",
+    "ids": [3433, null, null]
+  },
+  {
+    "npc": 200685,
+    "map": 2151,
+    "quest": 73146,
+    "name": "Vortex (Rare)",
+    "ids": [3437, null, null]
+  },
+  {
+    "npc": 200679,
+    "map": 2151,
+    "quest": 73148,
+    "name": "Storm-Touched Skitterer",
+    "ids": [3442, null, null]
+  },
+  {
+    "npc": 200688,
+    "map": 2151,
+    "quest": 73148,
+    "name": "Wildfire (Legendary)",
+    "ids": [3431, null, null]
+  },
+  {
+    "npc": 200686,
+    "map": 2151,
+    "quest": 73148,
+    "name": "Wildfire (Epic)",
+    "ids": [3435, null, null]
+  },
+  {
+    "npc": 200689,
+    "map": 2151,
+    "quest": 73148,
+    "name": "Wildfire (Rare)",
+    "ids": [3439, null, null]
+  },
+  {
+    "npc": 200678,
+    "map": 2151,
+    "quest": 73147,
+    "name": "Storm-Touched Slyvern",
+    "ids": [3443, null, null]
+  },
+  {
+    "npc": 200692,
+    "map": 2151,
+    "quest": 73147,
+    "name": "Tremblor (Legendary)",
+    "ids": [3430, null, null]
+  },
+  {
+    "npc": 200690,
+    "map": 2151,
+    "quest": 73147,
+    "name": "Tremblor (Epic)",
+    "ids": [3434, null, null]
+  },
+  {
+    "npc": 200693,
+    "map": 2151,
+    "quest": 73147,
+    "name": "Tremblor (Rare)",
+    "ids": [3438, null, null]
+  },
+  {
+    "npc": 200680,
+    "map": 2151,
+    "quest": 73149,
+    "name": "Storm-Touched Ohuna",
+    "ids": [3441, null, null]
+  },
+  {
+    "npc": 200696,
+    "map": 2151,
+    "quest": 73149,
+    "name": "Flow (Legendary)",
+    "ids": [3432, null, null]
+  },
+  {
+    "npc": 200694,
+    "map": 2151,
+    "quest": 73149,
+    "name": "Flow (Epic)",
+    "ids": [3436, null, null]
+  },
+  {
+    "npc": 200697,
+    "map": 2151,
+    "quest": 73149,
+    "name": "Flow (Rare)",
+    "ids": [3440, null, null]
+  },
+  {
+    "npc": 204926,
+    "map": 2133,
+    "quest": 75834,
+    "name": "Delver Mardei",
+    "ids": [3570, 3569, 3568]
+  },
+  {
+    "npc": 201004,
+    "map": 2133,
+    "quest": 75680,
+    "name": "Explorer Bezzert",
+    "ids": [3560, 3559, 3558]
+  },
+  {
+    "npc": 204792,
+    "map": 2133,
+    "quest": 75750,
+    "name": "Shinmura",
+    "ids": [3565, 3566, 3567]
+  },
+  {
+    "npc": 204934,
+    "map": 2133,
+    "quest": 75835,
+    "name": "Trainer Orlogg",
+    "ids": [3572, 3571, 3573]
+  },
+  {
+    "npc": 175778,
+    "map": 1565,
+    "quest": null,
+    "name": "Briarpaw",
+    "ids": [3070, null, null]
+  },
+  {
+    "npc": 175779,
+    "map": 1565,
+    "quest": null,
+    "name": "Chittermaw",
+    "ids": [3071, null, null]
+  },
+  {
+    "npc": 173377,
+    "map": 1565,
+    "quest": 61948,
+    "name": "Faryl",
+    "ids": [3003, 3004, 3005]
+  },
+  {
+    "npc": 173372,
+    "map": 1565,
+    "quest": 61946,
+    "name": "Glitterdust",
+    "ids": [3000, 3001, 3002]
+  },
+  {
+    "npc": 175780,
+    "map": 1565,
+    "quest": null,
+    "name": "Mistwing",
+    "ids": [3072, null, null]
+  },
+  {
+    "npc": 173376,
+    "map": 1565,
+    "quest": 61947,
+    "name": "Nightfang",
+    "ids": [2998, null, null]
+  },
+  {
+    "npc": 173381,
+    "map": 1565,
+    "quest": 61949,
+    "name": "Rascal",
+    "ids": [2999, null, null]
+  },
+  {
+    "npc": 175777,
+    "map": 1533,
+    "quest": null,
+    "name": "Crystalsnap",
+    "ids": [3068, null, null]
+  },
+  {
+    "npc": 175783,
+    "map": 1533,
+    "quest": null,
+    "name": "Digallo",
+    "ids": [3075, null, null]
+  },
+  {
+    "npc": 173133,
+    "map": 1533,
+    "quest": 61783,
+    "name": "Jawbone",
+    "ids": [2968, null, null]
+  },
+  {
+    "npc": 175785,
+    "map": 1533,
+    "quest": null,
+    "name": "Kostos",
+    "ids": [3077, null, null]
+  },
+  {
+    "npc": 173131,
+    "map": 1533,
+    "quest": 61784,
+    "name": "Stratios",
+    "ids": [2972, 2973, 2974]
+  },
+  {
+    "npc": 173129,
+    "map": 1533,
+    "quest": 61791,
+    "name": "Thenia",
+    "ids": [2969, 2970, 2971]
+  },
+  {
+    "npc": 173130,
+    "map": 1533,
+    "quest": 61787,
+    "name": "Zolla",
+    "ids": [2975, 2976, 2977]
+  },
+  {
+    "npc": 173257,
+    "map": 1536,
+    "quest": 61866,
+    "name": "Caregiver Maximillian",
+    "ids": [2980, 2981, 2982]
+  },
+  {
+    "npc": 173267,
+    "map": 1536,
+    "quest": 61868,
+    "name": "Dundley Stickyfingers",
+    "ids": [2986, 2987, 2988]
+  },
+  {
+    "npc": 175784,
+    "map": 1536,
+    "quest": null,
+    "name": "Gelatinous",
+    "ids": [3076, null, null]
+  },
+  {
+    "npc": 175786,
+    "map": 1536,
+    "quest": null,
+    "name": "Glurp",
+    "ids": [3078, null, null]
+  },
+  {
+    "npc": 173274,
+    "map": 1536,
+    "quest": 61870,
+    "name": "Gorgemouth",
+    "ids": [2978, null, null]
+  },
+  {
+    "npc": 173263,
+    "map": 1536,
+    "quest": 61867,
+    "name": "Rotgut",
+    "ids": [2983, 2984, 2985]
+  },
+  {
+    "npc": 173331,
+    "map": 1525,
+    "quest": 61886,
+    "name": "Addius the Tormentor",
+    "ids": [2996, null, null]
+  },
+  {
+    "npc": 173324,
+    "map": 1525,
+    "quest": 61885,
+    "name": "Eyegor",
+    "ids": [2992, 2993, 2994]
+  },
+  {
+    "npc": 173303,
+    "map": 1525,
+    "quest": 61879,
+    "name": "Scorch",
+    "ids": [2979, null, null]
+  },
+  {
+    "npc": 175781,
+    "map": 1525,
+    "quest": null,
+    "name": "Sewer Creeper",
+    "ids": [3073, null, null]
+  },
+  {
+    "npc": 173315,
+    "map": 1525,
+    "quest": 61883,
+    "name": "Sylla",
+    "ids": [2989, 2990, 2991]
+  },
+  {
+    "npc": 175782,
+    "map": 1525,
+    "quest": null,
+    "name": "The Countess",
+    "ids": [3074, null, null]
+  },
+  {
+    "npc": 160209,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Horu Cloudwatcher",
+    "ids": [2801, 2800, 2799]
+  },
+  {
+    "npc": 161650,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Liz",
+    "ids": [2816, null, null]
+  },
+  {
+    "npc": 161651,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Ralf",
+    "ids": [2817, null, null]
+  },
+  {
+    "npc": 161649,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Rampage",
+    "ids": [2815, null, null]
+  },
+  {
+    "npc": 160207,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Therin Skysong",
+    "ids": [2802, 2803, null]
+  },
+  {
+    "npc": 161662,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Char",
+    "ids": [2822, null, null]
+  },
+  {
+    "npc": 161663,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Tempton",
+    "ids": [2823, null, null]
+  },
+  {
+    "npc": 161661,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Wilbur",
+    "ids": [2821, null, null]
+  },
+  {
+    "npc": 161657,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Ninn Jah",
+    "ids": [2819, null, null]
+  },
+  {
+    "npc": 161658,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Shred",
+    "ids": [2820, null, null]
+  },
+  {
+    "npc": 161656,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Splint",
+    "ids": [2818, null, null]
+  },
+  {
+    "npc": 160206,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Alran Heartshade",
+    "ids": [2804, 2805, 2806]
+  },
+  {
+    "npc": 160208,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Zuna Skullcrush",
+    "ids": [2807, 2808, 2809]
+  },
+  {
+    "npc": 160210,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Tasha Riley",
+    "ids": [2810, 2811, 2812]
+  },
+  {
+    "npc": 160205,
+    "map": 1578,
+    "quest": 58458,
+    "name": "Pixy Wizzle",
+    "ids": [2814, null, null]
+  },
+  {
+    "npc": 150923,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Belchling",
+    "ids": [2609, 2611, 2601]
+  },
+  {
+    "npc": 150922,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Sludge Belcher",
+    "ids": [2608, null, null]
+  },
+  {
+    "npc": 150914,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Wandering Phantasm",
+    "ids": [2600, 2606, 2601]
+  },
+  {
+    "npc": 150911,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Crypt Fiend",
+    "ids": [2597, 2611, 2598]
+  },
+  {
+    "npc": 150925,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Liz the Tormentor",
+    "ids": [2612, null, null]
+  },
+  {
+    "npc": 155145,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Plagued Critters",
+    "ids": [2595, 2594, 2593]
+  },
+  {
+    "npc": 155267,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Risen Guard",
+    "ids": [2751, 2611, 2598]
+  },
+  {
+    "npc": 150929,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Nefarious Terry",
+    "ids": [2613, null, null]
+  },
+  {
+    "npc": 150918,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Tommy the Cruel",
+    "ids": [2603, null, null]
+  },
+  {
+    "npc": 150917,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Huncher",
+    "ids": [2602, null, null]
+  },
+  {
+    "npc": 150858,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Blackmane",
+    "ids": [2592, null, null]
+  },
+  {
+    "npc": 155414,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Ezra Grimm",
+    "ids": [2768, 2769, 2770]
+  },
+  {
+    "npc": 155413,
+    "map": 1505,
+    "quest": 56492,
+    "name": "Postmaster Malown",
+    "ids": [2774, 2771, 2772]
+  },
+  {
+    "npc": 146001,
+    "map": 840,
+    "quest": 54186,
+    "name": "Prototype Annoy-O-Tron",
+    "ids": [2501, null, null]
+  },
+  {
+    "npc": 146182,
+    "map": 841,
+    "quest": 54186,
+    "name": "Living Sludge",
+    "ids": [2503, 2486, 2486]
+  },
+  {
+    "npc": 146183,
+    "map": 841,
+    "quest": 54186,
+    "name": "Living Napalm",
+    "ids": [2502, 2500, 2496]
+  },
+  {
+    "npc": 146181,
+    "map": 841,
+    "quest": 54186,
+    "name": "Living Permafrost",
+    "ids": [2504, 2485, 2496]
+  },
+  {
+    "npc": 146932,
+    "map": 841,
+    "quest": 54186,
+    "name": "Door Control Console",
+    "ids": [2497, 2498, 2499]
+  },
+  {
+    "npc": 145971,
+    "map": 842,
+    "quest": 54186,
+    "name": "Cockroach",
+    "ids": [2486, 2496, 2486]
+  },
+  {
+    "npc": 145968,
+    "map": 842,
+    "quest": 54186,
+    "name": "Leper Rat",
+    "ids": [2485, 2490, 2500]
+  },
+  {
+    "npc": 146005,
+    "map": 842,
+    "quest": 54186,
+    "name": "Bloated Leper Rat",
+    "ids": [2495, null, null]
+  },
+  {
+    "npc": 146004,
+    "map": 842,
+    "quest": 54186,
+    "name": "Gnomeregan Guard Mechanostrider",
+    "ids": [2494, 2486, 2485]
+  },
+  {
+    "npc": 146003,
+    "map": 842,
+    "quest": 54186,
+    "name": "Gnomeregan Guard Tiger",
+    "ids": [2493, 2490, 2486]
+  },
+  {
+    "npc": 146002,
+    "map": 842,
+    "quest": 54186,
+    "name": "Gnomeregan Guard Wolf",
+    "ids": [2492, 2487, 2496]
+  },
+  {
+    "npc": 145988,
+    "map": 842,
+    "quest": 54186,
+    "name": "Pulverizer Bot Mk 6001",
+    "ids": [2488, null, null]
+  },
+  {
+    "npc": 154926,
+    "map": 1462,
+    "quest": 56397,
+    "name": "CK-9 Micro-Oppression Unit",
+    "ids": [2739, null, null]
+  },
+  {
+    "npc": 154925,
+    "map": 1462,
+    "quest": 56396,
+    "name": "Creakclank",
+    "ids": [2738, null, null]
+  },
+  {
+    "npc": 154922,
+    "map": 1462,
+    "quest": 56393,
+    "name": "Gnomefeaster",
+    "ids": [2735, null, null]
+  },
+  {
+    "npc": 154924,
+    "map": 1462,
+    "quest": 56395,
+    "name": "Goldenbot XD",
+    "ids": [2737, null, null]
+  },
+  {
+    "npc": 154923,
+    "map": 1462,
+    "quest": 56394,
+    "name": "Sputtertube",
+    "ids": [2736, null, null]
+  },
+  {
+    "npc": 154928,
+    "map": 1462,
+    "quest": 56399,
+    "name": "Unit 6",
+    "ids": [2741, null, null]
+  },
+  {
+    "npc": 154929,
+    "map": 1462,
+    "quest": 56400,
+    "name": "Unit 17",
+    "ids": [2742, null, null]
+  },
+  {
+    "npc": 154927,
+    "map": 1462,
+    "quest": 56398,
+    "name": "Unit 35",
+    "ids": [2740, null, null]
+  },
+  {
+    "npc": 154911,
+    "map": 1355,
+    "quest": 56382,
+    "name": "Chomp",
+    "ids": [2724, null, null]
+  },
+  {
+    "npc": 154915,
+    "map": 1355,
+    "quest": 56386,
+    "name": "Elderspawn of Nalaada",
+    "ids": [2728, null, null]
+  },
+  {
+    "npc": 154920,
+    "map": 1355,
+    "quest": 56391,
+    "name": "Frenzied Knifefang",
+    "ids": [2733, null, null]
+  },
+  {
+    "npc": 154921,
+    "map": 1355,
+    "quest": 56392,
+    "name": "Giant Opaline Conch",
+    "ids": [2734, null, null]
+  },
+  {
+    "npc": 154918,
+    "map": 1355,
+    "quest": 56389,
+    "name": "Kelpstone",
+    "ids": [2731, null, null]
+  },
+  {
+    "npc": 154917,
+    "map": 1355,
+    "quest": 56388,
+    "name": "Mindshackle",
+    "ids": [2730, null, null]
+  },
+  {
+    "npc": 154914,
+    "map": 1355,
+    "quest": 56385,
+    "name": "Pearlhusk Crawler",
+    "ids": [2727, null, null]
+  },
+  {
+    "npc": 154910,
+    "map": 1355,
+    "quest": 56381,
+    "name": "Prince Wiggletail",
+    "ids": [2723, null, null]
+  },
+  {
+    "npc": 154916,
+    "map": 1355,
+    "quest": 56387,
+    "name": "Ravenous Scalespawn",
+    "ids": [2729, null, null]
+  },
+  {
+    "npc": 154913,
+    "map": 1355,
+    "quest": 56384,
+    "name": "Shadowspike Lurker",
+    "ids": [2726, null, null]
+  },
+  {
+    "npc": 154912,
+    "map": 1355,
+    "quest": 56383,
+    "name": "Silence",
+    "ids": [2725, null, null]
+  },
+  {
+    "npc": 154919,
+    "map": 1355,
+    "quest": 56390,
+    "name": "Voltgorger",
+    "ids": [2732, null, null]
+  },
+  {
+    "npc": 139489,
+    "map": 896,
+    "quest": 52009,
+    "name": "Captain Hermes",
+    "ids": [2193, 2194, 2195]
+  },
+  {
+    "npc": 140461,
+    "map": 896,
+    "quest": 52218,
+    "name": "Dilbert McClint",
+    "ids": [2209, 2206, 2208]
+  },
+  {
+    "npc": 140813,
+    "map": 896,
+    "quest": 52278,
+    "name": "Fizzie Sparkwhistle",
+    "ids": [2210, 2211, 2212]
+  },
+  {
+    "npc": 140880,
+    "map": 896,
+    "quest": 52297,
+    "name": "Michael Skarn",
+    "ids": [2213, 2214, 2215]
+  },
+  {
+    "npc": 139987,
+    "map": 942,
+    "quest": 52126,
+    "name": "Bristlespine",
+    "ids": [2200, null, null]
+  },
+  {
+    "npc": 140315,
+    "map": 942,
+    "quest": 52165,
+    "name": "Eddie Fixit",
+    "ids": [2205, 2203, 2204]
+  },
+  {
+    "npc": 141002,
+    "map": 942,
+    "quest": 52316,
+    "name": "Ellie Vern",
+    "ids": [2220, 2221, 2222]
+  },
+  {
+    "npc": 141046,
+    "map": 942,
+    "quest": 52325,
+    "name": "Leana Darkwind",
+    "ids": [2223, 2225, 2226]
+  },
+  {
+    "npc": 141479,
+    "map": 895,
+    "quest": 52751,
+    "name": "Burly",
+    "ids": [2330, 2332, 2333]
+  },
+  {
+    "npc": 141215,
+    "map": 895,
+    "quest": 52455,
+    "name": "Chitara",
+    "ids": [2230, null, null]
+  },
+  {
+    "npc": 141292,
+    "map": 895,
+    "quest": 52471,
+    "name": "Delia Hanako",
+    "ids": [2233, 2232, 2231]
+  },
+  {
+    "npc": 141077,
+    "map": 895,
+    "quest": 52430,
+    "name": "Kwint",
+    "ids": [2229, 2228, 2227]
+  },
+  {
+    "npc": 141879,
+    "map": 864,
+    "quest": 52850,
+    "name": "Keeyo",
+    "ids": [2345, 2346, 2347]
+  },
+  {
+    "npc": 142054,
+    "map": 864,
+    "quest": 52878,
+    "name": "Kusa",
+    "ids": [2359, 2357, 2358]
+  },
+  {
+    "npc": 141945,
+    "map": 864,
+    "quest": 52856,
+    "name": "Sizzik",
+    "ids": [2355, 2354, 2353]
+  },
+  {
+    "npc": 141969,
+    "map": 864,
+    "quest": 52864,
+    "name": "Spineleaf",
+    "ids": [2356, null, null]
+  },
+  {
+    "npc": 141588,
+    "map": 863,
+    "quest": 52779,
+    "name": "Bloodtusk",
+    "ids": [2337, null, null]
+  },
+  {
+    "npc": 141799,
+    "map": 863,
+    "quest": 52799,
+    "name": "Grady Prett",
+    "ids": [2338, 2339, 2340]
+  },
+  {
+    "npc": 141814,
+    "map": 863,
+    "quest": 52803,
+    "name": "Korval Darkbeard",
+    "ids": [2341, 2343, 2344]
+  },
+  {
+    "npc": 141529,
+    "map": 863,
+    "quest": 52754,
+    "name": "Lozu",
+    "ids": [2334, 2335, 2336]
+  },
+  {
+    "npc": 142151,
+    "map": 862,
+    "quest": 52937,
+    "name": "Jammer",
+    "ids": [2367, null, null]
+  },
+  {
+    "npc": 142096,
+    "map": 862,
+    "quest": 52892,
+    "name": "Karaga",
+    "ids": [2360, 2361, 2363]
+  },
+  {
+    "npc": 142114,
+    "map": 862,
+    "quest": 52923,
+    "name": "Talia Sparkbrow",
+    "ids": [2364, 2365, 2366]
+  },
+  {
+    "npc": 142234,
+    "map": 862,
+    "quest": 52938,
+    "name": "Zujai",
+    "ids": [2368, 2370, 2371]
+  },
+  {
+    "npc": 119409,
+    "map": 836,
+    "quest": 46292,
+    "name": "Foe Reaper 50",
+    "ids": [2031, null, null]
+  },
+  {
+    "npc": 119346,
+    "map": 836,
+    "quest": 46292,
+    "name": "Unfortunate Defias",
+    "ids": [2023, 2038, 2039]
+  },
+  {
+    "npc": 119342,
+    "map": 836,
+    "quest": 46292,
+    "name": "Angry Geode",
+    "ids": [2027, 2038, 2040]
+  },
+  {
+    "npc": 119341,
+    "map": 836,
+    "quest": 46292,
+    "name": "Mining Monkey",
+    "ids": [2028, 2039, 2038]
+  },
+  {
+    "npc": 119408,
+    "map": 836,
+    "quest": 46292,
+    "name": "\"Captain\" Klutz",
+    "ids": [2033, null, null]
+  },
+  {
+    "npc": 119343,
+    "map": 836,
+    "quest": 46292,
+    "name": "Klutz's Battle Rat",
+    "ids": [2026, 2039, 2039]
+  },
+  {
+    "npc": 119345,
+    "map": 836,
+    "quest": 46292,
+    "name": "Klutz's Battle Monkey",
+    "ids": [2024, 2038, 2038]
+  },
+  {
+    "npc": 119344,
+    "map": 836,
+    "quest": 46292,
+    "name": "Klutz's Battle Bird",
+    "ids": [2025, 2039, 2040]
+  },
+  {
+    "npc": 119407,
+    "map": 836,
+    "quest": 46292,
+    "name": "Cookie's Leftovers",
+    "ids": [2032, null, null]
+  },
+  {
+    "npc": 116786,
+    "map": 825,
+    "quest": 45539,
+    "name": "Deviate Smallclaw",
+    "ids": [1989, 1989, 1988]
+  },
+  {
+    "npc": 116788,
+    "map": 825,
+    "quest": 45539,
+    "name": "Deviate Chomper",
+    "ids": [1988, 1988, 1988]
+  },
+  {
+    "npc": 116787,
+    "map": 825,
+    "quest": 45539,
+    "name": "Deviate Flapper",
+    "ids": [1987, 1989, 1987]
+  },
+  {
+    "npc": 116789,
+    "map": 825,
+    "quest": 45539,
+    "name": "Son of Skum",
+    "ids": [1990, 1987, 1989]
+  },
+  {
+    "npc": 116792,
+    "map": 825,
+    "quest": 45539,
+    "name": "Phyxia",
+    "ids": [1993, 1989, 1989]
+  },
+  {
+    "npc": 116791,
+    "map": 825,
+    "quest": 45539,
+    "name": "Dreadcoil",
+    "ids": [1992, 1988, 1989]
+  },
+  {
+    "npc": 116790,
+    "map": 825,
+    "quest": 45539,
+    "name": "Vilefang",
+    "ids": [1991, 1987, 1987]
+  },
+  {
+    "npc": 116793,
+    "map": 825,
+    "quest": 45539,
+    "name": "Hiss",
+    "ids": [1994, 1988, 1987]
+  },
+  {
+    "npc": 116794,
+    "map": 825,
+    "quest": 45539,
+    "name": "Growing Ectoplasm",
+    "ids": [1995, 1987, 1988]
+  },
+  {
+    "npc": 116795,
+    "map": 825,
+    "quest": 45539,
+    "name": "Budding Everliving Spore",
+    "ids": [1996, 1987, 1988]
+  },
+  {
+    "npc": 128020,
+    "map": 885,
+    "quest": 49054,
+    "name": "Bloat",
+    "ids": [2108, null, null]
+  },
+  {
+    "npc": 128021,
+    "map": 885,
+    "quest": 49055,
+    "name": "Earseeker",
+    "ids": [2109, null, null]
+  },
+  {
+    "npc": 128023,
+    "map": 885,
+    "quest": 49057,
+    "name": "Minixis",
+    "ids": [2111, null, null]
+  },
+  {
+    "npc": 128024,
+    "map": 885,
+    "quest": 49058,
+    "name": "One-of-Many",
+    "ids": [2110, null, null]
+  },
+  {
+    "npc": 128022,
+    "map": 885,
+    "quest": 49056,
+    "name": "Pilfer",
+    "ids": [2112, null, null]
+  },
+  {
+    "npc": 128019,
+    "map": 885,
+    "quest": 49053,
+    "name": "Watcher",
+    "ids": [2107, null, null]
+  },
+  {
+    "npc": 128009,
+    "map": 830,
+    "quest": 49043,
+    "name": "Baneglow",
+    "ids": [2097, null, null]
+  },
+  {
+    "npc": 128011,
+    "map": 830,
+    "quest": 49045,
+    "name": "Deathscreech",
+    "ids": [2099, null, null]
+  },
+  {
+    "npc": 128008,
+    "map": 830,
+    "quest": 49042,
+    "name": "Foulclaw",
+    "ids": [2096, null, null]
+  },
+  {
+    "npc": 128012,
+    "map": 830,
+    "quest": 49046,
+    "name": "Gnasher",
+    "ids": [2100, null, null]
+  },
+  {
+    "npc": 128010,
+    "map": 830,
+    "quest": 49044,
+    "name": "Retch",
+    "ids": [2098, null, null]
+  },
+  {
+    "npc": 128007,
+    "map": 830,
+    "quest": 49041,
+    "name": "Ruinhoof",
+    "ids": [2095, null, null]
+  },
+  {
+    "npc": 128013,
+    "map": 882,
+    "quest": 49047,
+    "name": "Bucky",
+    "ids": [2101, null, null]
+  },
+  {
+    "npc": 128017,
+    "map": 882,
+    "quest": 49051,
+    "name": "Corrupted Blood of Argus",
+    "ids": [2105, null, null]
+  },
+  {
+    "npc": 128015,
+    "map": 882,
+    "quest": 49049,
+    "name": "Gloamwing",
+    "ids": [2103, null, null]
+  },
+  {
+    "npc": 128018,
+    "map": 882,
+    "quest": 49052,
+    "name": "Mar'cuus",
+    "ids": [2106, null, null]
+  },
+  {
+    "npc": 128016,
+    "map": 882,
+    "quest": 49050,
+    "name": "Shadeflicker",
+    "ids": [2104, null, null]
+  },
+  {
+    "npc": 128014,
+    "map": 882,
+    "quest": 49048,
+    "name": "Snozz",
+    "ids": [2102, null, null]
+  },
+  {
+    "npc": 117950,
+    "map": 646,
+    "quest": 46112,
+    "name": "Madam Viciosa",
+    "ids": [2011, 2012, 2013]
+  },
+  {
+    "npc": 117951,
+    "map": 646,
+    "quest": 46113,
+    "name": "Nameless Mystic",
+    "ids": [2008, 2009, 2010]
+  },
+  {
+    "npc": 117934,
+    "map": 646,
+    "quest": 46111,
+    "name": "Sissix",
+    "ids": [2014, 2015, 2016]
+  },
+  {
+    "npc": 98489,
+    "map": 630,
+    "quest": 40310,
+    "name": "Shipwrecked Captive",
+    "ids": [1781, 1782, 1780]
+  },
+  {
+    "npc": 106476,
+    "map": 630,
+    "quest": 42146,
+    "name": "Beguiling Orb",
+    "ids": [1893, 1894, 1892]
+  },
+  {
+    "npc": 105898,
+    "map": 630,
+    "quest": 42063,
+    "name": "Blottis",
+    "ids": [1883, null, null]
+  },
+  {
+    "npc": 97323,
+    "map": 630,
+    "quest": 42165,
+    "name": "Felspider",
+    "ids": [1731, 647, 706]
+  },
+  {
+    "npc": 106552,
+    "map": 630,
+    "quest": 42159,
+    "name": "Nightwatcher Merayl",
+    "ids": [1897, 1898, 1899]
+  },
+  {
+    "npc": 106417,
+    "map": 630,
+    "quest": 42148,
+    "name": "Vinu",
+    "ids": [1891, 478, 1583]
+  },
+  {
+    "npc": 106542,
+    "map": 630,
+    "quest": 42154,
+    "name": "Wounded Azurewing Whelpling",
+    "ids": [1895, 1896, null]
+  },
+  {
+    "npc": 107489,
+    "map": 627,
+    "quest": 42442,
+    "name": "Amalia",
+    "ids": [1905, 1904, 1906]
+  },
+  {
+    "npc": 99210,
+    "map": 627,
+    "quest": 40299,
+    "name": "Bodhi Sunwayver",
+    "ids": [1800, 1801, 1799]
+  },
+  {
+    "npc": 99742,
+    "map": 627,
+    "quest": 41881,
+    "name": "Heliosus",
+    "ids": [1815, null, null]
+  },
+  {
+    "npc": 99182,
+    "map": 627,
+    "quest": 40298,
+    "name": "Sir Galveston",
+    "ids": [1795, 1796, 1797]
+  },
+  {
+    "npc": 105241,
+    "map": 627,
+    "quest": 41886,
+    "name": "Splint Jr.",
+    "ids": [1855, null, null]
+  },
+  {
+    "npc": 105840,
+    "map": 627,
+    "quest": 42062,
+    "name": "Stitches Jr. Jr.",
+    "ids": [1880, null, null]
+  },
+  {
+    "npc": 97804,
+    "map": 627,
+    "quest": 40277,
+    "name": "Tiffany Nelson",
+    "ids": [1748, 1746, 1745]
+  },
+  {
+    "npc": 99077,
+    "map": 650,
+    "quest": 40280,
+    "name": "Bredda Tenderhide",
+    "ids": [1790, 1791, 1792]
+  },
+  {
+    "npc": 99150,
+    "map": 650,
+    "quest": 40282,
+    "name": "Grixis Tinypop",
+    "ids": [1798, 1793, 1794]
+  },
+  {
+    "npc": 104782,
+    "map": 650,
+    "quest": 41766,
+    "name": "Hungry Icefang",
+    "ids": [1843, 1441, 391]
+  },
+  {
+    "npc": 105841,
+    "map": 650,
+    "quest": 42064,
+    "name": "Lil'idan",
+    "ids": [1881, null, null]
+  },
+  {
+    "npc": 104553,
+    "map": 659,
+    "quest": 41687,
+    "name": "Odrogg",
+    "ids": [1842, 1841, 1840]
+  },
+  {
+    "npc": 98572,
+    "map": 656,
+    "quest": 41624,
+    "name": "Rocko",
+    "ids": [1811, null, null]
+  },
+  {
+    "npc": 105842,
+    "map": 634,
+    "quest": 42067,
+    "name": "Chromadon",
+    "ids": [1882, null, null]
+  },
+  {
+    "npc": 105512,
+    "map": 634,
+    "quest": 41948,
+    "name": "Envoy of the Hunt",
+    "ids": [1871, 1872, null]
+  },
+  {
+    "npc": 99878,
+    "map": 634,
+    "quest": 41958,
+    "name": "Ominitron Defense System",
+    "ids": [1816, 1817, 1818]
+  },
+  {
+    "npc": 98270,
+    "map": 634,
+    "quest": 40278,
+    "name": "Robert Craig",
+    "ids": [1770, 1772, 1771]
+  },
+  {
+    "npc": 105387,
+    "map": 634,
+    "quest": 41935,
+    "name": "Andurs",
+    "ids": [1867, null, null]
+  },
+  {
+    "npc": 105386,
+    "map": 634,
+    "quest": 41935,
+    "name": "Rydyr",
+    "ids": [1866, null, null]
+  },
+  {
+    "npc": 105455,
+    "map": 634,
+    "quest": 41944,
+    "name": "Trapper Jarrun",
+    "ids": [1868, 1869, 1870]
+  },
+  {
+    "npc": 97709,
+    "map": 680,
+    "quest": 40337,
+    "name": "Master Tamer Flummox",
+    "ids": [1742, null, null]
+  },
+  {
+    "npc": 105352,
+    "map": 680,
+    "quest": 41931,
+    "name": "Surging Mana Crystal",
+    "ids": [1863, 1864, 1865]
+  },
+  {
+    "npc": 105323,
+    "map": 680,
+    "quest": 41914,
+    "name": "Ancient Catacomb Eggs",
+    "ids": [1860, 1861, 1862]
+  },
+  {
+    "npc": 105250,
+    "map": 680,
+    "quest": 41895,
+    "name": "Aulier",
+    "ids": [1857, 1858, 1859]
+  },
+  {
+    "npc": 105674,
+    "map": 680,
+    "quest": 41990,
+    "name": "Varenne",
+    "ids": [1873, 1874, 1875]
+  },
+  {
+    "npc": 105779,
+    "map": 680,
+    "quest": 42015,
+    "name": "Felsoul Seer",
+    "ids": [1877, 1878, 1879]
+  },
+  {
+    "npc": 99035,
+    "map": 641,
+    "quest": 40279,
+    "name": "Durian Strongfruit",
+    "ids": [1789, 1787, 1788]
+  },
+  {
+    "npc": 105093,
+    "map": 641,
+    "quest": 41862,
+    "name": "Fragment of Fire",
+    "ids": [1851, 1852, 1853]
+  },
+  {
+    "npc": 97511,
+    "map": 641,
+    "quest": 42190,
+    "name": "Shimmering Aquafly",
+    "ids": [1734, 393, 1583]
+  },
+  {
+    "npc": 104992,
+    "map": 641,
+    "quest": 41861,
+    "name": "The Maw",
+    "ids": [1849, null, null]
+  },
+  {
+    "npc": 105009,
+    "map": 641,
+    "quest": 41855,
+    "name": "Thistleleaf Bully",
+    "ids": [1850, 479, 393]
+  },
+  {
+    "npc": 104970,
+    "map": 641,
+    "quest": 41860,
+    "name": "Xorvasc",
+    "ids": [1847, 1846, 1848]
+  },
+  {
+    "npc": 85622,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1479, 1482, null]
+  },
+  {
+    "npc": 85517,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1483, 1484, 1485]
+  },
+  {
+    "npc": 85659,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1486, null, null]
+  },
+  {
+    "npc": 85624,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1488, 1487, null]
+  },
+  {
+    "npc": 85625,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1489, 1490, null]
+  },
+  {
+    "npc": 85626,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1492, 1494, 1493]
+  },
+  {
+    "npc": 85627,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1496, 1497, 1498]
+  },
+  {
+    "npc": 79751,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1409, null, null]
+  },
+  {
+    "npc": 85629,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1500, 1499, null]
+  },
+  {
+    "npc": 85630,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1501, 1502, 1503]
+  },
+  {
+    "npc": 85650,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1480, null, null]
+  },
+  {
+    "npc": 85632,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1504, 1505, 1506]
+  },
+  {
+    "npc": 85685,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1507, null, null]
+  },
+  {
+    "npc": 85634,
+    "map": 582,
+    "quest": 37644,
+    "name": null,
+    "ids": [1508, 1509, 1510]
+  },
+  {
+    "npc": 79179,
+    "map": 582,
+    "quest": 37644,
+    "name": "Squirt",
+    "ids": [1400, 1401, 1402]
+  },
+  {
+    "npc": 91016,
+    "map": 582,
+    "quest": 38299,
+    "name": null,
+    "ids": [1648, 1651, 1649]
+  },
+  {
+    "npc": 90675,
+    "map": 582,
+    "quest": 38299,
+    "name": null,
+    "ids": [1640, 1641, 1642]
+  },
+  {
+    "npc": 91017,
+    "map": 582,
+    "quest": 38299,
+    "name": null,
+    "ids": [1654, 1653, 1652]
+  },
+  {
+    "npc": 91014,
+    "map": 582,
+    "quest": 38299,
+    "name": null,
+    "ids": [1637, 1643, 1644]
+  },
+  {
+    "npc": 91015,
+    "map": 582,
+    "quest": 38299,
+    "name": null,
+    "ids": [1646, 1645, 1647]
+  },
+  {
+    "npc": 91363,
+    "map": 590,
+    "quest": 38300,
+    "name": null,
+    "ids": [1648, 1651, 1649]
+  },
+  {
+    "npc": 91026,
+    "map": 590,
+    "quest": 38300,
+    "name": null,
+    "ids": [1640, 1641, 1642]
+  },
+  {
+    "npc": 91364,
+    "map": 590,
+    "quest": 38300,
+    "name": null,
+    "ids": [1654, 1653, 1652]
+  },
+  {
+    "npc": 91361,
+    "map": 590,
+    "quest": 38300,
+    "name": null,
+    "ids": [1637, 1643, 1644]
+  },
+  {
+    "npc": 91362,
+    "map": 590,
+    "quest": 38300,
+    "name": null,
+    "ids": [1646, 1645, 1647]
+  },
+  {
+    "npc": 85420,
+    "map": 582,
+    "quest": 36423,
+    "name": null,
+    "ids": [1473, null, null]
+  },
+  {
+    "npc": 89131,
+    "map": 582,
+    "quest": 36423,
+    "name": null,
+    "ids": [1472, null, null]
+  },
+  {
+    "npc": 89130,
+    "map": 582,
+    "quest": 36423,
+    "name": null,
+    "ids": [1474, null, null]
+  },
+  {
+    "npc": 87124,
+    "map": 539,
+    "quest": 37203,
+    "name": "Ashlei",
+    "ids": [1547, 1548, 1549]
+  },
+  {
+    "npc": 83837,
+    "map": 543,
+    "quest": 37201,
+    "name": "Cymre Brightblade",
+    "ids": [1443, 1444, 1424]
+  },
+  {
+    "npc": 87122,
+    "map": 525,
+    "quest": 37205,
+    "name": "Gargra",
+    "ids": [1550, 1552, 1553]
+  },
+  {
+    "npc": 87125,
+    "map": 535,
+    "quest": 37208,
+    "name": "Taralune",
+    "ids": [1560, 1561, 1562]
+  },
+  {
+    "npc": 87110,
+    "map": 550,
+    "quest": 37206,
+    "name": "Tarr the Terrible",
+    "ids": [1555, 1554, 1556]
+  },
+  {
+    "npc": 87123,
+    "map": 542,
+    "quest": 37207,
+    "name": "Vesharr",
+    "ids": [1558, 1559, 1557]
+  },
+  {
+    "npc": 94645,
+    "map": 534,
+    "quest": 39168,
+    "name": "Bleakclaw",
+    "ids": [1681, 1468, 1586]
+  },
+  {
+    "npc": 94638,
+    "map": 534,
+    "quest": 39161,
+    "name": "Chaos Pup",
+    "ids": [1674, 417, 1591]
+  },
+  {
+    "npc": 94637,
+    "map": 534,
+    "quest": 39160,
+    "name": "Corrupted Thundertail",
+    "ids": [1673, 417, 1581]
+  },
+  {
+    "npc": 94639,
+    "map": 534,
+    "quest": 39162,
+    "name": "Cursed Spirit",
+    "ids": [1675, 1581, 1468]
+  },
+  {
+    "npc": 94644,
+    "map": 534,
+    "quest": 39167,
+    "name": "Dark Gazer",
+    "ids": [1680, 1468, 1593]
+  },
+  {
+    "npc": 94650,
+    "map": 534,
+    "quest": 39173,
+    "name": "Defiled Earth",
+    "ids": [1686, 417, 1591]
+  },
+  {
+    "npc": 94642,
+    "map": 534,
+    "quest": 39165,
+    "name": "Direflame",
+    "ids": [1678, 1581, 1591]
+  },
+  {
+    "npc": 94647,
+    "map": 534,
+    "quest": 39170,
+    "name": "Dreadwalker",
+    "ids": [1683, 417, 1593]
+  },
+  {
+    "npc": 94640,
+    "map": 534,
+    "quest": 39163,
+    "name": "Felfly",
+    "ids": [1676, 450, 450]
+  },
+  {
+    "npc": 94601,
+    "map": 534,
+    "quest": 39157,
+    "name": "Felsworn Sentry",
+    "ids": [1671, 1586, 1468]
+  },
+  {
+    "npc": 94643,
+    "map": 534,
+    "quest": 39166,
+    "name": "Mirecroak",
+    "ids": [1679, 483, 483]
+  },
+  {
+    "npc": 94648,
+    "map": 534,
+    "quest": 39171,
+    "name": "Netherfist",
+    "ids": [1684, 1586, 1468]
+  },
+  {
+    "npc": 94649,
+    "map": 534,
+    "quest": 39172,
+    "name": "Skrillix",
+    "ids": [1685, 1581, 1581]
+  },
+  {
+    "npc": 94641,
+    "map": 534,
+    "quest": 39164,
+    "name": "Tainted Maulclaw",
+    "ids": [1677, 417, 1593]
+  },
+  {
+    "npc": 94646,
+    "map": 534,
+    "quest": 39169,
+    "name": "Vile Blood of Draenor",
+    "ids": [1682, 483, 1468]
+  },
+  {
+    "npc": 71927,
+    "map": 571,
+    "quest": 33137,
+    "name": "Chen Stormstout",
+    "ids": [1282, 1281, 1280]
+  },
+  {
+    "npc": 71931,
+    "map": 571,
+    "quest": 33137,
+    "name": "Taran Zhu",
+    "ids": [1295, 1293, 1292]
+  },
+  {
+    "npc": 71924,
+    "map": 571,
+    "quest": 33137,
+    "name": "Wrathion",
+    "ids": [1299, 1301, 1300]
+  },
+  {
+    "npc": 71933,
+    "map": 571,
+    "quest": 33137,
+    "name": "Blingtron 4000",
+    "ids": [1278, 1279, 1277]
+  },
+  {
+    "npc": 71930,
+    "map": 571,
+    "quest": 33137,
+    "name": "Shademaster Kiryn",
+    "ids": [1288, 1287, 1286]
+  },
+  {
+    "npc": 71932,
+    "map": 571,
+    "quest": 33137,
+    "name": "Wise Mari",
+    "ids": [1296, 1298, 1297]
+  },
+  {
+    "npc": 71934,
+    "map": 571,
+    "quest": 33137,
+    "name": "Dr. Ion Goldbloom",
+    "ids": [1269, 1271, 1268]
+  },
+  {
+    "npc": 71926,
+    "map": 571,
+    "quest": 33137,
+    "name": "Lorewalker Cho",
+    "ids": [1285, 1284, 1283]
+  },
+  {
+    "npc": 71929,
+    "map": 571,
+    "quest": 33137,
+    "name": "Sully \"The Pickle\" McLeary",
+    "ids": [1291, 1289, 1290]
+  },
+  {
+    "npc": 72285,
+    "map": 571,
+    "quest": 33137,
+    "name": "Chi-Chi, Hatchling of Chi-Ji",
+    "ids": [1311, null, null]
+  },
+  {
+    "npc": 72009,
+    "map": 571,
+    "quest": 33137,
+    "name": "Xu-Fu, Cub of Xuen",
+    "ids": [1267, null, null]
+  },
+  {
+    "npc": 72291,
+    "map": 571,
+    "quest": 33137,
+    "name": "Yu'la, Broodling of Yu'lon",
+    "ids": [1317, null, null]
+  },
+  {
+    "npc": 72290,
+    "map": 571,
+    "quest": 33137,
+    "name": "Zao, Calfling of Niuzao",
+    "ids": [1319, null, null]
+  },
+  {
+    "npc": 68558,
+    "map": 422,
+    "quest": 32869,
+    "name": "Gorespine",
+    "ids": [1187, null, null]
+  },
+  {
+    "npc": 68566,
+    "map": 418,
+    "quest": 32868,
+    "name": "Skitterer Xi'a",
+    "ids": [1195, null, null]
+  },
+  {
+    "npc": 68564,
+    "map": 379,
+    "quest": 32604,
+    "name": "Dos-Ryga",
+    "ids": [1193, null, null]
+  },
+  {
+    "npc": 68563,
+    "map": 379,
+    "quest": 32604,
+    "name": "Kafi",
+    "ids": [1192, null, null]
+  },
+  {
+    "npc": 68555,
+    "map": 371,
+    "quest": 32604,
+    "name": "Ka'wi the Gorger",
+    "ids": [1129, null, null]
+  },
+  {
+    "npc": 68565,
+    "map": 371,
+    "quest": 32604,
+    "name": "Nitun",
+    "ids": [1194, null, null]
+  },
+  {
+    "npc": 68562,
+    "map": 388,
+    "quest": 32869,
+    "name": "Ti'un the Wanderer",
+    "ids": [1191, null, null]
+  },
+  {
+    "npc": 68559,
+    "map": 390,
+    "quest": 32869,
+    "name": "No-No",
+    "ids": [1188, null, null]
+  },
+  {
+    "npc": 68560,
+    "map": 376,
+    "quest": 32868,
+    "name": "Greyhoof",
+    "ids": [1189, null, null]
+  },
+  {
+    "npc": 68561,
+    "map": 376,
+    "quest": 32868,
+    "name": "Lucky Yi",
+    "ids": [1190, null, null]
+  },
+  {
+    "npc": 176655,
+    "map": 379,
+    "quest": 63435,
+    "name": "Anthea",
+    "ids": [3089, 3090, 3091]
+  },
+  {
+    "npc": 162470,
+    "map": 1530,
+    "quest": 58748,
+    "name": "Baruk Stone Defender",
+    "ids": [2860, null, null]
+  },
+  {
+    "npc": 162468,
+    "map": 1530,
+    "quest": 58746,
+    "name": "K'tiny the Mad",
+    "ids": [2858, null, null]
+  },
+  {
+    "npc": 162469,
+    "map": 1530,
+    "quest": 58747,
+    "name": "Tormentius",
+    "ids": [2859, null, null]
+  },
+  {
+    "npc": 162471,
+    "map": 1530,
+    "quest": 58749,
+    "name": "Vil'thik Hatchling",
+    "ids": [2861, null, null]
+  },
+  {
+    "npc": 73626,
+    "map": 554,
+    "quest": 33222,
+    "name": "Little Tommy Newcomer",
+    "ids": [1339, null, null]
+  },
+  {
+    "npc": 68462,
+    "map": 422,
+    "quest": 32439,
+    "name": "Flowing Pandaren Spirit",
+    "ids": [1132, 1133, 1138]
+  },
+  {
+    "npc": 66739,
+    "map": 422,
+    "quest": 31957,
+    "name": "Wastewalker Shu",
+    "ids": [1009, 1008, 1007]
+  },
+  {
+    "npc": 66733,
+    "map": 418,
+    "quest": 31954,
+    "name": "Mo'ruk",
+    "ids": [998, 1000, 999]
+  },
+  {
+    "npc": 66738,
+    "map": 379,
+    "quest": 31956,
+    "name": "Courageous Yon",
+    "ids": [1003, 1002, 1001]
+  },
+  {
+    "npc": 68465,
+    "map": 379,
+    "quest": 32441,
+    "name": "Thundering Pandaren Spirit",
+    "ids": [1141, 1134, 1137]
+  },
+  {
+    "npc": 66730,
+    "map": 371,
+    "quest": 31953,
+    "name": "Hyuna of the Shrines",
+    "ids": [994, 993, 992]
+  },
+  {
+    "npc": 68464,
+    "map": 371,
+    "quest": 32440,
+    "name": "Whispering Pandaren Spirit",
+    "ids": [1135, 1136, 1140]
+  },
+  {
+    "npc": 68463,
+    "map": 388,
+    "quest": 32434,
+    "name": "Burning Pandaren Spirit",
+    "ids": [1130, 1139, 1131]
+  },
+  {
+    "npc": 66918,
+    "map": 388,
+    "quest": 31991,
+    "name": "Seeker Zusshi",
+    "ids": [1006, 1005, 1004]
+  },
+  {
+    "npc": 66741,
+    "map": 390,
+    "quest": 31958,
+    "name": "Aki the Chosen",
+    "ids": [1012, 1011, 1010]
+  },
+  {
+    "npc": 66734,
+    "map": 376,
+    "quest": 31955,
+    "name": "Farmer Nishi",
+    "ids": [997, 996, 995]
+  },
+  {
+    "npc": 66815,
+    "map": 207,
+    "quest": 31973,
+    "name": "Bordin Steadyfist",
+    "ids": [985, 984, 983]
+  },
+  {
+    "npc": 115307,
+    "map": 120,
+    "quest": 44767,
+    "name": "Algalon the Observer",
+    "ids": [1971, 1972, 1973]
+  },
+  {
+    "npc": 66635,
+    "map": 117,
+    "quest": 31931,
+    "name": "Beegle Blastfuse",
+    "ids": [967, 966, 965]
+  },
+  {
+    "npc": 66639,
+    "map": 121,
+    "quest": 31934,
+    "name": "Gutretch",
+    "ids": [976, 975, 974]
+  },
+  {
+    "npc": 66675,
+    "map": 118,
+    "quest": 31935,
+    "name": "Major Payne",
+    "ids": [979, 978, 977]
+  },
+  {
+    "npc": 66636,
+    "map": 127,
+    "quest": 31932,
+    "name": "Nearly Headless Jacob",
+    "ids": [970, 969, 968]
+  },
+  {
+    "npc": 66638,
+    "map": 115,
+    "quest": 31933,
+    "name": "Okrut Dragonwaste",
+    "ids": [973, 972, 971]
+  },
+  {
+    "npc": 66557,
+    "map": 104,
+    "quest": 31926,
+    "name": "Bloodknight Antari",
+    "ids": [964, 963, 962]
+  },
+  {
+    "npc": 66553,
+    "map": 111,
+    "quest": 31925,
+    "name": "Morulu The Elder",
+    "ids": [961, 960, 959]
+  },
+  {
+    "npc": 66552,
+    "map": 107,
+    "quest": 31924,
+    "name": "Narrok",
+    "ids": [958, 957, 956]
+  },
+  {
+    "npc": 66550,
+    "map": 100,
+    "quest": 31922,
+    "name": "Nicki Tinytech",
+    "ids": [952, 951, 950]
+  },
+  {
+    "npc": 66551,
+    "map": 102,
+    "quest": 31923,
+    "name": "Ras'an",
+    "ids": [955, 954, 953]
+  },
+  {
+    "npc": 67370,
+    "map": 407,
+    "quest": 32175,
+    "name": "Jeremy Feasel",
+    "ids": [1065, 1067, 1066]
+  },
+  {
+    "npc": 85519,
+    "map": 407,
+    "quest": 36471,
+    "name": "Christoph VonFeasel",
+    "ids": [1477, 1476, 1475]
+  },
+  {
+    "npc": 162465,
+    "map": 1527,
+    "quest": 58743,
+    "name": "Aqir Sandcrawler",
+    "ids": [2856, null, null]
+  },
+  {
+    "npc": 162466,
+    "map": 1527,
+    "quest": 58745,
+    "name": "Blotto",
+    "ids": [2857, null, null]
+  },
+  {
+    "npc": 162458,
+    "map": 1527,
+    "quest": 58742,
+    "name": "Retinus the Seeker",
+    "ids": [2854, null, null]
+  },
+  {
+    "npc": 162461,
+    "map": 1527,
+    "quest": 58744,
+    "name": "Whispers",
+    "ids": [2855, null, null]
+  },
+  {
+    "npc": 115286,
+    "map": 10,
+    "quest": 45083,
+    "name": "Crysa",
+    "ids": [1983, 1981, 1982]
+  },
+  {
+    "npc": 66819,
+    "map": 198,
+    "quest": 31972,
+    "name": "Brok",
+    "ids": [982, 981, 980]
+  },
+  {
+    "npc": 66824,
+    "map": 249,
+    "quest": 31971,
+    "name": "Obalis",
+    "ids": [991, 990, 989]
+  },
+  {
+    "npc": 66466,
+    "map": 83,
+    "quest": 31909,
+    "name": "Stone Cold Trixxy",
+    "ids": [929, 928, 927]
+  },
+  {
+    "npc": 66412,
+    "map": 80,
+    "quest": 31908,
+    "name": "Elena Flutterfly",
+    "ids": [926, 925, 924]
+  },
+  {
+    "npc": 66442,
+    "map": 77,
+    "quest": 31907,
+    "name": "Zoltan",
+    "ids": [923, 922, 921]
+  },
+  {
+    "npc": 66452,
+    "map": 64,
+    "quest": 31906,
+    "name": "Kela Grimtotem",
+    "ids": [917, 916, 915]
+  },
+  {
+    "npc": 66436,
+    "map": 70,
+    "quest": 31905,
+    "name": "Grazzle the Great",
+    "ids": [913, 912, 911]
+  },
+  {
+    "npc": 66352,
+    "map": 69,
+    "quest": 31871,
+    "name": "Traitor Gluk",
+    "ids": [906, 905, 904]
+  },
+  {
+    "npc": 66422,
+    "map": 199,
+    "quest": 31904,
+    "name": "Cassandra Kaboom",
+    "ids": [909, 908, 907]
+  },
+  {
+    "npc": 66372,
+    "map": 66,
+    "quest": 31872,
+    "name": "Merda Stronghoof",
+    "ids": [902, 901, 900]
+  },
+  {
+    "npc": 66137,
+    "map": 65,
+    "quest": 31862,
+    "name": "Zonya the Sadist",
+    "ids": [899, 898, 897]
+  },
+  {
+    "npc": 66136,
+    "map": 63,
+    "quest": 31854,
+    "name": "Analynn",
+    "ids": [896, 895, 894]
+  },
+  {
+    "npc": 66135,
+    "map": 10,
+    "quest": 31819,
+    "name": "Dagra the Fierce",
+    "ids": [893, 892, 891]
+  },
+  {
+    "npc": 66126,
+    "map": 1,
+    "quest": 31818,
+    "name": "Zunta",
+    "ids": [890, 889, null]
+  },
+  {
+    "npc": 124617,
+    "map": 30,
+    "quest": 47895,
+    "name": "Environeer Bert",
+    "ids": [2068, 2067, 2066]
+  },
+  {
+    "npc": 66822,
+    "map": 241,
+    "quest": 31974,
+    "name": "Goz Banefury",
+    "ids": [988, 987, 986]
+  },
+  {
+    "npc": 66522,
+    "map": 42,
+    "quest": 31916,
+    "name": "Lydia Accoste",
+    "ids": [949, 948, 947]
+  },
+  {
+    "npc": 66520,
+    "map": 36,
+    "quest": 31914,
+    "name": "Durin Darkhammer",
+    "ids": [946, 945, 944]
+  },
+  {
+    "npc": 66518,
+    "map": 51,
+    "quest": 31913,
+    "name": "Everessa",
+    "ids": [943, 942, 941]
+  },
+  {
+    "npc": 66515,
+    "map": 32,
+    "quest": 31912,
+    "name": "Kortas Darkhammer",
+    "ids": [939, 938, 937]
+  },
+  {
+    "npc": 66512,
+    "map": 23,
+    "quest": 31911,
+    "name": "Deiza Plaguehorn",
+    "ids": [936, 935, 934]
+  },
+  {
+    "npc": 66478,
+    "map": 26,
+    "quest": 31910,
+    "name": "David Kosse",
+    "ids": [933, 932, 931]
+  },
+  {
+    "npc": 65656,
+    "map": 210,
+    "quest": 31851,
+    "name": "Bill Buckler",
+    "ids": [888, 887, 886]
+  },
+  {
+    "npc": 63194,
+    "map": 50,
+    "quest": 31852,
+    "name": "Steven Lisbane",
+    "ids": [885, 884, 883]
+  },
+  {
+    "npc": 65655,
+    "map": 47,
+    "quest": 31850,
+    "name": "Eric Davidson",
+    "ids": [882, 881, 880]
+  },
+  {
+    "npc": 65651,
+    "map": 49,
+    "quest": 31781,
+    "name": "Lindsay",
+    "ids": [879, 878, 877]
+  },
+  {
+    "npc": 65648,
+    "map": 52,
+    "quest": 31780,
+    "name": "Old MacDonald",
+    "ids": [876, 875, 874]
+  },
+  {
+    "npc": 64330,
+    "map": 37,
+    "quest": 31693,
+    "name": "Julia Stevens",
+    "ids": [873, 872, null]
+  }
+]

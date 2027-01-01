@@ -14,9 +14,9 @@ export function PetEditModal({ pet, onClose, onSuccess }: PetEditModalProps) {
       className='lg:max-w-4xl w-full max-h-[90vh]'
     >
       <Heading as='h2' className='mb-2.5 lg:mb-5'>
-        {pet.icon ? (
+        {pet.icon_url || pet.icon ? (
           <Image
-            src={pet.icon?.secure_url}
+            src={pet.icon_url || pet.icon?.secure_url || ''}
             alt={pet.name}
             className='w-10 h-10 mr-2.5 lg:mr-5 inline-block'
             width={24}

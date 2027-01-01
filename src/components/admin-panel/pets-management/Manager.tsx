@@ -12,7 +12,7 @@ import {
   deletePet,
   deletePets,
 } from '@/actions/supabase/pets-schema/pets/deletePets';
-import { useRouter } from 'next/navigation';
+import type { PetFilter } from '@/lib/pet-filters';
 
 export function PetsManager({ initialPets, path }: PetsManagerProps) {
   const [pets, setPets] = useState<Pet[]>(initialPets || []);
@@ -20,7 +20,6 @@ export function PetsManager({ initialPets, path }: PetsManagerProps) {
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
   const [viewing, setViewing] = useState<Pet | null>(null);
   const [editing, setEditing] = useState<Pet | null>(null);
-  const router = useRouter();
 
   // Pagination state
   const [currentPage, setCurrentPage] = useState(1);
@@ -29,41 +28,65 @@ export function PetsManager({ initialPets, path }: PetsManagerProps) {
   const [totalItems, setTotalItems] = useState(0);
   const [loading, setLoading] = useState(false);
 
-  // Fetch pets when page or pageSize changes
+  const [filter, setFilter] = useState<PetFilter>('all');
+  const [search, setSearch] = useState('');
+  const [revision, setRevision] = useState(0);
+  const [error, setError] = useState('');
+
   useEffect(() => {
-    const fetchPets = async (page: number, size: number) => {
-      setLoading(true);
-      const result = await getPets(page, size);
-      if (result.success) {
-        setPets(result.data || []);
-        setTotalPages(result.totalPages || 1);
-        setTotalItems(result.count || 0);
-      }
-      setLoading(false);
+    let active = true;
+    const timer = setTimeout(
+      async () => {
+        try {
+          const result = await getPets(currentPage, pageSize, search, filter);
+          if (!active) return;
+          if (!result.success) {
+            if (result.outOfRange && currentPage > 1) {
+              setCurrentPage(currentPage - 1);
+              return;
+            }
+            throw new Error(result.error);
+          }
+          const last = result.totalPages || 1;
+          if (currentPage > last) {
+            setCurrentPage(last);
+            return;
+          }
+          setPets(result.data || []);
+          setTotalPages(last);
+          setTotalItems(result.count || 0);
+          setError('');
+        } catch {
+          if (active) setError('Unable to load pets. Please try again.');
+        } finally {
+          if (active) setLoading(false);
+        }
+      },
+      search ? 250 : 0,
+    );
+    return () => {
+      active = false;
+      clearTimeout(timer);
     };
-    fetchPets(currentPage, pageSize);
-  }, [currentPage, pageSize]);
-  // TODO: check why the page does not refresh after editing a pet, even though the data is updated in the database. Maybe we need to revalidate the path after editing a pet? - did that, seek other option
-  const refreshPets = async () => {
-    const result = await getPets(pageSize, currentPage, path);
-    if (result.success) {
-      const data = result && result.data ? result.data : [];
-      setPets(data);
-      router.refresh();
-    }
+  }, [currentPage, pageSize, search, filter, revision]);
+
+  const refreshPets = () => {
+    setLoading(true);
+    setSelected([]);
+    setRevision((value) => value + 1);
   };
 
   const handleDelete = async (petId: number) => {
     const result = await deletePet(petId, path);
     if (result.success) {
-      setPets((prev) => prev.filter((pet) => pet.id !== petId));
+      refreshPets();
     }
   };
 
   const handleBulkDelete = async (petIds: number[]) => {
     const result = await deletePets(petIds, path);
     if (result.success) {
-      setPets((prev) => prev.filter((pet) => !petIds.includes(pet.id)));
+      refreshPets();
     }
   };
 
@@ -81,21 +104,48 @@ export function PetsManager({ initialPets, path }: PetsManagerProps) {
   };
 
   const handlePageChange = (page: number) => {
+    if (page === currentPage) return;
+    setLoading(true);
     setCurrentPage(page);
     setSelected([]); // Clear selection when changing pages
   };
 
   const handlePageSizeChange = (newSize: number) => {
+    setLoading(true);
     setPageSize(newSize);
     setCurrentPage(1); // Reset to first page when changing page size
     setSelected([]);
+  };
+
+  const pagination = {
+    currentPage,
+    totalPages,
+    pageSize,
+    totalItems,
+    onPageChange: handlePageChange,
+    onPageSizeChange: handlePageSizeChange,
   };
 
   return (
     <>
       <PetsToolbar
         pets={pets}
-        setPets={setPets}
+        search={search}
+        filter={filter}
+        total={totalItems}
+        loading={loading || !!error}
+        onSearch={(term) => {
+          setSearch(term);
+          setCurrentPage(1);
+          setSelected([]);
+          setLoading(true);
+        }}
+        onFilter={(value) => {
+          setFilter(value);
+          setCurrentPage(1);
+          setSelected([]);
+          setLoading(true);
+        }}
         selected={selected}
         setSelected={setSelected}
         viewMode={viewMode}
@@ -106,8 +156,11 @@ export function PetsManager({ initialPets, path }: PetsManagerProps) {
         <div className='flex justify-center items-center py-12'>
           <div className='animate-spin rounded-full h-12 w-12 border-b-2 border-humanoid'></div>
         </div>
+      ) : error ? (
+        <p role='alert'>{error}</p>
       ) : (
         <>
+          {totalPages > 1 && <Pagination {...pagination} />}
           <PetsLayout
             pets={pets}
             selected={selected}
@@ -118,16 +171,7 @@ export function PetsManager({ initialPets, path }: PetsManagerProps) {
             onDelete={handleDelete}
           />
 
-          {pets.length >= pageSize && (
-            <Pagination
-              currentPage={currentPage}
-              totalPages={totalPages}
-              onPageChange={handlePageChange}
-              pageSize={pageSize}
-              onPageSizeChange={handlePageSizeChange}
-              totalItems={totalItems}
-            />
-          )}
+          {totalItems > 0 && <Pagination {...pagination} />}
         </>
       )}
       {viewing && (

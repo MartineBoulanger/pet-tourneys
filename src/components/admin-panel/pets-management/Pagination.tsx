@@ -1,5 +1,6 @@
 'use client';
 
+import { useId } from 'react';
 import { Button, Select, Option } from '@/components/ui';
 import { cn } from '@/utils/cn';
 import { FaChevronLeft, FaChevronRight } from 'react-icons/fa';
@@ -13,6 +14,7 @@ export function Pagination({
   onPageSizeChange,
   totalItems,
 }: AdminPaginationProps) {
+  const sizeId = useId();
   const pageSizeOptions = [10, 20, 50, 100];
 
   const getPageNumbers = () => {
@@ -46,15 +48,13 @@ export function Pagination({
     return rangeWithDots;
   };
 
-  if (totalPages <= 1) return null;
-
   return (
-    <div className='bg-background px-2.5 lg:p-5 rounded-b-lg flex flex-col sm:flex-row items-center justify-between gap-4 py-4'>
+    <div className='bg-background px-2.5 lg:p-5 rounded-b-lg flex flex-col xl:flex-row items-center justify-between gap-4 py-4'>
       <div className='flex items-center gap-2 text-sm text-foreground/70'>
         <span>{'Show'}</span>
         <Select
           label='Page Size'
-          id='page-size'
+          id={sizeId}
           name='page-size'
           value={pageSize}
           onChange={(e) => onPageSizeChange(Number(e.target.value))}
@@ -73,8 +73,9 @@ export function Pagination({
         </span>
       </div>
 
-      <div className='flex items-center gap-1'>
+      <div className='flex flex-wrap justify-center items-center gap-1'>
         <Button
+          aria-label='Previous page'
           onClick={() => onPageChange(currentPage - 1)}
           disabled={currentPage === 1}
           className={cn(
@@ -93,6 +94,7 @@ export function Pagination({
         {getPageNumbers().map((page, index) => (
           <Button
             key={index}
+            aria-current={page === currentPage ? 'page' : undefined}
             variant={currentPage === page ? 'primary' : 'link'}
             onClick={() => typeof page === 'number' && onPageChange(page)}
             disabled={typeof page !== 'number'}
@@ -111,6 +113,7 @@ export function Pagination({
         ))}
 
         <Button
+          aria-label='Next page'
           onClick={() => onPageChange(currentPage + 1)}
           disabled={currentPage === totalPages}
           className={cn(

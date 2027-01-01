@@ -1,49 +1,25 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { petFilters, type PetFilter } from '@/lib/pet-filters';
 import { FaSearch } from 'react-icons/fa';
 import { IoGrid, IoList } from 'react-icons/io5';
-import { getPets } from '@/actions/supabase/pets-schema/pets/getPets';
-import { searchPets } from '@/actions/supabase/pets-schema/pets/searchPets';
 import { PetsToolbarProps } from '@/types/supabase.types';
-import { Button, Input } from '@/components/ui';
+import { Button, Input, Select, Option } from '@/components/ui';
 
 export function PetsToolbar({
   pets,
-  setPets,
+  search,
+  filter,
+  onSearch,
+  onFilter,
+  total,
+  loading,
   selected,
   setSelected,
   viewMode,
   setViewMode,
   onBulkDelete,
 }: PetsToolbarProps) {
-  const [searchTerm, setSearchTerm] = useState('');
-
-  const handleSearch = async (term: string) => {
-    if (term.trim() === '') {
-      const result = await getPets();
-      if (result.success) {
-        const data = result && result.data ? result.data : [];
-        setPets(data);
-      }
-      return;
-    }
-
-    const result = await searchPets(term);
-    if (result.success) {
-      const data = result && result.data ? result.data : [];
-      setPets(data);
-    }
-  };
-
-  useEffect(() => {
-    const delayDebounce = setTimeout(() => {
-      handleSearch(searchTerm);
-    }, 300);
-
-    return () => clearTimeout(delayDebounce);
-  }, [searchTerm]);
-
   const handleBulkDelete = async () => {
     if (selected.length > 0 && confirm(`Delete ${selected.length} pet(s)?`)) {
       onBulkDelete(selected);
@@ -66,15 +42,26 @@ export function PetsToolbar({
           <div className='relative'>
             <FaSearch className='absolute left-3 top-2/3 transform -translate-y-1/2 text-humanoid w-4 h-4' />
             <Input
-              label='Search pets'
+              label='Name, species or NPC ID'
               name='search'
               id='search'
               type='search'
-              value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
+              value={search}
+              onChange={(e) => onSearch(e.target.value)}
               className='pl-10'
             />
           </div>
+          <Select
+            label='Filter'
+            id='pet-filter'
+            name='pet-filter'
+            value={filter}
+            onChange={(e) => onFilter(e.target.value as PetFilter)}
+          >
+            {Object.entries(petFilters).map(([value, label]) => (
+              <Option key={value} value={value} label={label} />
+            ))}
+          </Select>
         </div>
 
         <div className='flex flex-wrap items-center gap-2.5'>
@@ -114,10 +101,10 @@ export function PetsToolbar({
         </div>
       </div>
 
-      {pets.length > 0 && (
+      {!loading && pets.length > 0 && (
         <div className='mt-2.5 lg:mt-5 flex items-center gap-4'>
           <span className='text-sm text-foreground/70'>
-            {`Showing ${pets.length} pet(s)`}
+            {`Showing ${pets.length} of ${total} pets`}
           </span>
           {selected.length === 0 && (
             <Button
@@ -125,7 +112,7 @@ export function PetsToolbar({
               variant='inverted'
               className='text-sm'
             >
-              {'Select All'}
+              {'Select page'}
             </Button>
           )}
         </div>
