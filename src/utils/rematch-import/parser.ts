@@ -500,7 +500,8 @@ export function buildRematchData(
     );
 
     const name = asString(value.name) ?? '(unnamed team)';
-    let notes = asString(value.notes)?.trim() ?? '';
+    const notes = asString(value.notes) ?? '';
+    let importNotes = notes.trim();
 
     const npcId = targets[0] ?? null;
     const npc = npcId !== null ? encodeBase32(npcId) : '';
@@ -514,7 +515,9 @@ export function buildRematchData(
     if (code) {
       const wrappedScript = wrapScript(code);
 
-      notes = notes ? `${notes}\n\n${wrappedScript}` : wrappedScript;
+      importNotes = importNotes
+        ? `${importNotes}\n\n${wrappedScript}`
+        : wrappedScript;
 
       scripted++;
     }
@@ -535,8 +538,8 @@ export function buildRematchData(
       importString += `:${preferencesExport}`;
     }
 
-    if (notes) {
-      importString += `:N:${escapeNotes(notes)}`;
+    if (importNotes) {
+      importString += `:N:${escapeNotes(importNotes)}`;
     }
 
     teamsById[id] = {
@@ -556,6 +559,7 @@ export function buildRematchData(
 
       hasScript: Boolean(code),
       script: code?.trim() ?? '',
+      notes,
 
       importString,
     };
@@ -828,7 +832,14 @@ function buildDefaultPetMatchSettings(): PetMatchSettings {
       theme: 'dark',
       petCardBackground: 'marble',
       compactPetListRows: false,
+      showFolderTabs: false,
+      hiddenFolderTabs: null,
       teamCardHeightMode: 'normal',
+      showMenuIcon: true,
+      showFavoriteIcon: true,
+      showNotesIcon: false,
+      showScriptIcon: false,
+      showStatisticsIcon: false,
       petTypeFilterDisplayMode: 'both',
       petListBreedPosition: 'right',
     },
@@ -839,7 +850,9 @@ function buildDefaultPetMatchSettings(): PetMatchSettings {
     petCardTeamsEnabled: true,
     petCardLevellingQueueEnabled: true,
     petCardTargetEnabled: true,
+    petCardBattleSlotsEnabled: true,
     levellingQueueAutoAddMode: 'disabled',
+    levellingQueueAutoLoadNext: true,
     summonedPetMode: 'keep',
     restorePreviousSummonedPet: false,
     autoOpenNotesOnPvEBattle: false,
@@ -940,7 +953,7 @@ export function buildPetMatchTeam(
     specialSlots,
     targetNPCIDs: team.npcId !== null ? [team.npcId] : [],
     script: team.script,
-    notes: '',
+    notes: team.notes,
     description: '',
     strategy: '',
     tags: [],
