@@ -15,7 +15,7 @@ export function PetSearch({
         type='text'
         value={searchTerm}
         onChange={(e) => onSearchChange(e.target.value)}
-        placeholder='Search by name, ID, ability or expansion...'
+        placeholder='Search by name, species ID, NPC ID, ability name or expansion...'
         className='px-10 w-full'
         label='Search Battle Pets'
         id='search-battle-pets'

@@ -79,7 +79,7 @@ export async function PetDetails({ pet }: { pet: Pet }) {
           abilities={abilities}
           showHeading
         />
-        <PetLinks pet={pet} />
+        <PetLinks pet={pet} petTypeColor={petTypeColor} />
         {/* Pet Type Image on background */}
         <PetTypeImage pet={pet} />
       </div>

@@ -1,8 +1,15 @@
 import { FaRocket, FaPaw, FaCat } from 'react-icons/fa';
 import { FiExternalLink } from 'react-icons/fi';
-import type { PetJournalFields } from '@/types/supabase.types';
+import type { PET_TYPE_COLORS, PetJournalFields } from '@/types/supabase.types';
+import { Heading } from '../ui';
 
-export function PetLinks({ pet }: { pet: PetJournalFields }) {
+export function PetLinks({
+  pet,
+  petTypeColor,
+}: {
+  pet: PetJournalFields;
+  petTypeColor?: PET_TYPE_COLORS;
+}) {
   const npc = pet.npc_id;
   const url = pet.warcraftpets_url;
 
@@ -32,6 +39,14 @@ export function PetLinks({ pet }: { pet: PetJournalFields }) {
   return (
     <nav aria-label='External pet resources' className='relative z-10'>
       <div className='rounded-full w-full max-w-[600px] h-[2px] my-5 bg-medium-grey' />
+
+      <Heading
+        as='h2'
+        className='mb-2.5'
+        style={{ color: petTypeColor ?? '#11a7f5' }}
+      >
+        External links
+      </Heading>
 
       <div className='flex flex-wrap gap-2.5'>
         {links.map(({ label, Icon, href }) =>

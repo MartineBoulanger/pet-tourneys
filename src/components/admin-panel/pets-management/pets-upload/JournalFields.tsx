@@ -1,4 +1,4 @@
-import { Heading, Input, Select, Option, Paragraph } from '@/components/ui';
+import { Input, Select, Option, Paragraph } from '@/components/ui';
 import { PetLinks } from '@/components/pets/PetLinks';
 import type { PetJournalFields } from '@/types/supabase.types';
 
@@ -84,10 +84,6 @@ export function IconField({ value, onChange }: Props) {
 export function SourceFields({ value, onChange }: Props) {
   return (
     <div className='space-y-4'>
-      <Heading as='h3' className='text-lg font-semibold text-humanoid'>
-        External links
-      </Heading>
-
       <PetLinks pet={value} />
 
       <Paragraph className='text-sm text-foreground/70'>

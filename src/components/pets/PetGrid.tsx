@@ -1,6 +1,5 @@
 'use client';
 
-import { useState } from 'react';
 import { IoFilter } from 'react-icons/io5';
 import { PetCard } from './PetCard';
 import { Pet } from '@/types/supabase.types';
@@ -12,8 +11,9 @@ import { usePetsFilters } from '@/hooks/usePetsFilters';
 import { DownloadAllPetsButton } from '@/components/layout';
 
 export const PetGrid = ({ pets }: { pets: Pet[] }) => {
-  const [filtersOpen, setFiltersOpen] = useState(false);
   const {
+    filtersOpen,
+    toggleFilters,
     searchTerm,
     handleSearch,
     activeFilterCount,
@@ -34,7 +34,8 @@ export const PetGrid = ({ pets }: { pets: Pet[] }) => {
       <div className='flex gap-2.5'>
         <PetSearch searchTerm={searchTerm} onSearchChange={handleSearch} />
         <Button
-          onClick={() => setFiltersOpen((prev) => !prev)}
+          onClick={toggleFilters}
+          aria-expanded={filtersOpen}
           className='flex items-center self-end gap-2.5 py-2'
         >
           <IoFilter className='h-4 w-4' />
@@ -45,7 +46,7 @@ export const PetGrid = ({ pets }: { pets: Pet[] }) => {
             </span>
           )}
         </Button>
-        {(activeFilterCount > 0 || searchTerm) && (
+        {(activeFilterCount > 0 || searchTerm || currentPage > 1) && (
           <Button
             variant='secondary'
             onClick={handleResetFilters}

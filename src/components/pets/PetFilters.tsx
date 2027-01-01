@@ -52,10 +52,10 @@ export function PetFilters({
 }: PetFiltersProps) {
   const affixOptions = [
     { value: '', label: 'All' },
-    { value: 'affix1', label: 'Affix 1 (Week 1-2)' },
-    { value: 'affix2', label: 'Affix 2 (Week 3-4)' },
-    { value: 'affix3', label: 'Affix 3 (Week 5-6)' },
-    { value: 'affix4', label: 'Affix 4 (Week 7-8)' },
+    { value: 's4affix1', label: 'S4 - Affix 1 (Week 1-2)' },
+    { value: 's4affix2', label: 'S4 - Affix 2 (Week 3-4)' },
+    { value: 's4affix3', label: 'S4 - Affix 3 (Week 5-6)' },
+    { value: 's4affix4', label: 'S4 - Affix 4 (Week 7-8)' },
   ];
 
   return (
@@ -107,6 +107,12 @@ export function PetFilters({
           onChange={onFilterChange}
         />
         <CheckboxFilter
+          label='Unobtainable'
+          filterKey='unobtainable'
+          checked={filters.unobtainable}
+          onChange={onFilterChange}
+        />
+        <CheckboxFilter
           label='Alliance only'
           filterKey='isAllianceOnly'
           checked={filters.isAllianceOnly}
@@ -116,6 +122,12 @@ export function PetFilters({
           label='Horde only'
           filterKey='isHordeOnly'
           checked={filters.isHordeOnly}
+          onChange={onFilterChange}
+        />
+        <CheckboxFilter
+          label='Unique pets only'
+          filterKey='isUnique'
+          checked={filters.isUnique}
           onChange={onFilterChange}
         />
         <CheckboxFilter
@@ -135,9 +147,9 @@ export function PetFilters({
       {/* Select PML affixes filters */}
       <div className='grid sm:grid-cols-2 lg:grid-cols-4 pt-2 border-t border-medium-grey'>
         <Select
-          label='PML Season 4 Affixes'
-          id='PML Season 4 Affixes'
-          name='PML Season 4 Affixes'
+          label='PML Season Affixes'
+          id='PML Season Affixes'
+          name='PML Season Affixes'
           value={filters.pmlAffix}
           onChange={(e) => onFilterChange('pmlAffix', e.target.value)}
         >

@@ -497,13 +497,11 @@ export type PetJournalFields = {
   warcraftpets_url?: string | null;
 };
 
-export type Pet = PetJournalFields & Omit<
-  PetsDB['pets']['Tables']['pets']['Row'],
-  'image' | 'icon'
-> & {
-  image: CloudinaryImage | null;
-  icon: CloudinaryImage | null;
-};
+export type Pet = PetJournalFields &
+  Omit<PetsDB['pets']['Tables']['pets']['Row'], 'image' | 'icon'> & {
+    image: CloudinaryImage | null;
+    icon: CloudinaryImage | null;
+  };
 
 export type PetType = PetsDB['pets']['Enums']['types'];
 export type PetBreed = PetsDB['pets']['Enums']['breeds'];
@@ -895,6 +893,8 @@ export type PetFilters = {
   breed: string;
   tradable: boolean;
   capturable: boolean;
+  unobtainable: boolean;
+  isUnique: boolean;
   isAllianceOnly: boolean;
   isHordeOnly: boolean;
   isVanity: boolean;
